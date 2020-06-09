@@ -1,1 +1,2418 @@
-<svg width="700" height="717" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" overflow="hidden"><defs><clipPath id="clip0"><path d="M10 183 710 183 710 900 10 900Z" fill-rule="evenodd" clip-rule="evenodd"/></clipPath></defs><g clip-path="url(#clip0)" transform="translate(-10 -183)"><path d="M12.5001 615.167C12.5001 608.171 18.1713 602.5 25.1672 602.5L695.833 602.5C702.829 602.5 708.5 608.171 708.5 615.167L708.5 665.833C708.5 672.829 702.829 678.5 695.833 678.5L25.1672 678.5C18.1713 678.5 12.5001 672.829 12.5001 665.833Z" stroke="#507E32" stroke-width="1.33333" stroke-miterlimit="8" fill="#70AD47" fill-rule="evenodd"/><text fill="#FFFFFF" font-family="Calibri,Calibri_MSFontService,sans-serif" font-weight="400" font-size="15" transform="translate(344.003 636)">FPGA<tspan x="-40.2534" y="17">10CL025YU256xxG</tspan></text><path d="M284.5 489.5C284.5 481.216 291.216 474.5 299.5 474.5L572.5 474.5C580.784 474.5 587.5 481.216 587.5 489.5L587.5 549.5C587.5 557.784 580.784 564.5 572.5 564.5L299.5 564.5C291.216 564.5 284.5 557.784 284.5 549.5Z" stroke="#507E32" stroke-width="1.33333" stroke-miterlimit="8" fill="#70AD47" fill-rule="evenodd"/><text fill="#FFFFFF" font-family="Calibri,Calibri_MSFontService,sans-serif" font-weight="400" font-size="15" transform="translate(406.352 515)">SO<tspan x="16.3333" y="0">-</tspan>DIMM<tspan x="-7.25333" y="17">Jetson Nano</tspan></text><path d="M186.5 722.667C186.5 719.261 189.261 716.5 192.667 716.5L256.333 716.5C259.739 716.5 262.5 719.261 262.5 722.667L262.5 747.333C262.5 750.739 259.739 753.5 256.333 753.5L192.667 753.5C189.261 753.5 186.5 750.739 186.5 747.333Z" stroke="#507E32" stroke-width="1.33333" stroke-miterlimit="8" fill="#70AD47" fill-rule="evenodd"/><text fill="#FFFFFF" font-family="Calibri,Calibri_MSFontService,sans-serif" font-weight="400" font-size="15" transform="translate(213.175 731)">MD<tspan x="-16.92" y="17">DRV8312</tspan></text><path d="M617.5 489.5C617.5 481.216 624.216 474.5 632.5 474.5L693.5 474.5C701.784 474.5 708.5 481.216 708.5 489.5L708.5 549.5C708.5 557.784 701.784 564.5 693.5 564.5L632.5 564.5C624.216 564.5 617.5 557.784 617.5 549.5Z" stroke="#507E32" stroke-width="1.33333" stroke-miterlimit="8" fill="#70AD47" fill-rule="evenodd"/><text fill="#FFFFFF" font-family="Calibri,Calibri_MSFontService,sans-serif" font-weight="400" font-size="15" transform="translate(632.149 515)">GreenPAK<tspan x="-4.2533" y="17">SLG46826G</tspan></text><path d="M12.5001 268.834C12.5001 265.336 15.3356 262.5 18.8335 262.5L157.167 262.5C160.664 262.5 163.5 265.336 163.5 268.834L163.5 294.167C163.5 297.664 160.664 300.5 157.167 300.5L18.8335 300.5C15.3356 300.5 12.5001 297.664 12.5001 294.167Z" stroke="#507E32" stroke-width="1.33333" stroke-miterlimit="8" fill="#70AD47" fill-rule="evenodd"/><text fill="#FFFFFF" font-family="Calibri,Calibri_MSFontService,sans-serif" font-weight="400" font-size="15" transform="translate(65.9271 277)">USB PD<tspan x="-35.8333" y="17">CYPD5125</tspan><tspan x="25.6667" y="17">-</tspan>40LQXIT</text><rect x="398.5" y="186.5" width="75" height="38" stroke="#5B9BD5" stroke-width="1.33333" stroke-miterlimit="8" fill="#FFFFFF"/><text font-family="Calibri,Calibri_MSFontService,sans-serif" font-weight="400" font-size="13" transform="translate(404.432 201)">USB Type<tspan x="51.1667" y="0">-</tspan>C<tspan x="14.7534" y="16">Port 1</tspan></text><rect x="12.5001" y="186.5" width="151" height="38" stroke="#5B9BD5" stroke-width="1.33333" stroke-miterlimit="8" fill="#FFFFFF"/><text font-family="Calibri,Calibri_MSFontService,sans-serif" font-weight="400" font-size="13" transform="translate(54.5938 202)">USB<tspan font-size="15" x="25.3333" y="0">Type</tspan><tspan font-size="15" x="54.1667" y="0">-</tspan><tspan font-size="15" x="58.6667" y="0">C</tspan><tspan font-size="15" x="15.2467" y="17">Port 2</tspan></text><rect x="617.5" y="186.5" width="91" height="38" stroke="#5B9BD5" stroke-width="1.33333" stroke-miterlimit="8" fill="#FFFFFF"/><text font-family="Calibri,Calibri_MSFontService,sans-serif" font-weight="400" font-size="15" transform="translate(647.479 211)">XT60</text><rect x="277.5" y="829.5" width="75" height="45" stroke="#5B9BD5" stroke-width="1.33333" stroke-miterlimit="8" fill="#FFFFFF"/><text font-family="Calibri,Calibri_MSFontService,sans-serif" font-weight="400" transform="translate(294.727 841)">Motor 2<tspan x="-11.2533" y="15">Micro</tspan><tspan x="17.4133" y="15">-</tspan><tspan x="21.08" y="15">Fit </tspan>3.0<tspan x="-0.0866699" y="29">2x4 pins</tspan></text><rect x="186.5" y="829.5" width="76" height="45" stroke="#5B9BD5" stroke-width="1.33333" stroke-miterlimit="8" fill="#FFFFFF"/><text font-family="Calibri,Calibri_MSFontService,sans-serif" font-weight="400" transform="translate(204.008 841)">Motor 1<tspan x="-11.2533" y="15">Micro</tspan><tspan x="17.4133" y="15">-</tspan><tspan x="21.08" y="15">Fit </tspan>3.0<tspan x="-0.0866547" y="29">2x4 pins</tspan></text><path d="M277.5 722.667C277.5 719.261 280.261 716.5 283.667 716.5L346.333 716.5C349.739 716.5 352.5 719.261 352.5 722.667L352.5 747.333C352.5 750.739 349.739 753.5 346.333 753.5L283.667 753.5C280.261 753.5 277.5 750.739 277.5 747.333Z" stroke="#507E32" stroke-width="1.33333" stroke-miterlimit="8" fill="#70AD47" fill-rule="evenodd"/><text fill="#FFFFFF" font-family="Calibri,Calibri_MSFontService,sans-serif" font-weight="400" font-size="15" transform="translate(303.894 731)">MD<tspan x="-16.92" y="17">DRV8312</tspan></text><rect x="368.5" y="829.5" width="75" height="45" stroke="#5B9BD5" stroke-width="1.33333" stroke-miterlimit="8" fill="#FFFFFF"/><text font-family="Calibri,Calibri_MSFontService,sans-serif" font-weight="400" transform="translate(385.446 841)">Motor 3<tspan x="-11.2533" y="15">Micro</tspan><tspan x="17.4133" y="15">-</tspan><tspan x="21.08" y="15">Fit </tspan>3.0<tspan x="-0.0866699" y="29">2x4 pins</tspan></text><rect x="458.5" y="829.5" width="76" height="45" stroke="#5B9BD5" stroke-width="1.33333" stroke-miterlimit="8" fill="#FFFFFF"/><text font-family="Calibri,Calibri_MSFontService,sans-serif" font-weight="400" transform="translate(476.165 841)">Motor 4<tspan x="-11.2534" y="15">Micro</tspan><tspan x="17.4133" y="15">-</tspan><tspan x="21.08" y="15">Fit </tspan><tspan x="36.08" y="15">3.0</tspan><tspan x="-0.0866699" y="29">2x4 pins</tspan></text><rect x="549.5" y="829.5" width="76" height="45" stroke="#5B9BD5" stroke-width="1.33333" stroke-miterlimit="8" fill="#FFFFFF"/><text font-family="Calibri,Calibri_MSFontService,sans-serif" font-weight="400" transform="translate(566.883 841)">Motor 5<tspan x="-6.92004" y="15">Pin </tspan>Header<tspan x="-0.0866699" y="29">1x8 pins</tspan></text><path d="M368.5 722.667C368.5 719.261 371.261 716.5 374.667 716.5L437.333 716.5C440.739 716.5 443.5 719.261 443.5 722.667L443.5 747.333C443.5 750.739 440.739 753.5 437.333 753.5L374.667 753.5C371.261 753.5 368.5 750.739 368.5 747.333Z" stroke="#507E32" stroke-width="1.33333" stroke-miterlimit="8" fill="#70AD47" fill-rule="evenodd"/><text fill="#FFFFFF" font-family="Calibri,Calibri_MSFontService,sans-serif" font-weight="400" font-size="15" transform="translate(394.613 731)">MD<tspan x="-16.92" y="17">DRV8312</tspan></text><path d="M458.5 722.667C458.5 719.261 461.261 716.5 464.667 716.5L528.333 716.5C531.739 716.5 534.5 719.261 534.5 722.667L534.5 747.333C534.5 750.739 531.739 753.5 528.333 753.5L464.667 753.5C461.261 753.5 458.5 750.739 458.5 747.333Z" stroke="#507E32" stroke-width="1.33333" stroke-miterlimit="8" fill="#70AD47" fill-rule="evenodd"/><text fill="#FFFFFF" font-family="Calibri,Calibri_MSFontService,sans-serif" font-weight="400" font-size="15" transform="translate(485.331 731)">MD<tspan x="-16.92" y="17">DRV8312</tspan></text><path d="M549.5 722.667C549.5 719.261 552.261 716.5 555.667 716.5L619.333 716.5C622.739 716.5 625.5 719.261 625.5 722.667L625.5 747.333C625.5 750.739 622.739 753.5 619.333 753.5L555.667 753.5C552.261 753.5 549.5 750.739 549.5 747.333Z" stroke="#507E32" stroke-width="1.33333" stroke-miterlimit="8" fill="#70AD47" fill-rule="evenodd"/><text fill="#FFFFFF" font-family="Calibri,Calibri_MSFontService,sans-serif" font-weight="400" font-size="15" transform="translate(576.05 731)">MD<tspan x="-16.92" y="17">DRV8312</tspan></text><path d="M225.167 753.5 225.167 823.766 223.833 823.766 223.833 753.5ZM224.5 823.766 228.5 821.099 224.5 829.099 220.5 821.099Z" fill="#548235"/><path d="M316.167 753.5 316.167 823.766 314.833 823.766 314.833 753.5ZM315.5 823.766 319.5 821.099 315.5 829.099 311.5 821.099Z" fill="#548235"/><path d="M406.167 753.5 406.167 823.766 404.833 823.766 404.833 753.5ZM405.5 823.766 409.5 821.099 405.5 829.099 401.5 821.099Z" fill="#548235"/><path d="M497.167 753.5 497.167 823.766 495.833 823.766 495.833 753.5ZM496.5 823.766 500.5 821.099 496.5 829.099 492.5 821.099Z" fill="#548235"/><path d="M588.167 753.5 588.167 823.766 586.833 823.766 586.833 753.5ZM587.5 823.766 591.5 821.099 587.5 829.099 583.5 821.099Z" fill="#548235"/><path d="M640.5 722.667C640.5 719.261 643.261 716.5 646.667 716.5L702.333 716.5C705.739 716.5 708.5 719.261 708.5 722.667L708.5 747.333C708.5 750.739 705.739 753.5 702.333 753.5L646.667 753.5C643.261 753.5 640.5 750.739 640.5 747.333Z" stroke="#507E32" stroke-width="1.33333" stroke-miterlimit="8" fill="#70AD47" fill-rule="evenodd"/><text fill="#FFFFFF" font-family="Calibri,Calibri_MSFontService,sans-serif" font-weight="400" font-size="15" transform="translate(657.319 732)">ADC2<tspan font-size="13" x="-13.3334" y="16">ADS1015</tspan><tspan font-size="9" x="36" y="12">[1</tspan><tspan font-size="10" x="43.1666" y="12">]</tspan></text><path d="M0-0.666667 80.0456-0.666667 80.0456 28.6862 78.7122 28.6862 78.7122 0 79.3789 0.666667 0 0.666667ZM79.3789 28.6862 83.3789 26.0195 79.3789 34.0195 75.3789 26.0195Z" fill="#70AD47" transform="matrix(1 0 0 -1 594.5 787.52)"/><path d="M579.5 788C579.5 786.067 582.858 784.5 587 784.5 591.142 784.5 594.5 786.067 594.5 788 594.5 789.933 591.142 791.5 587 791.5 582.858 791.5 579.5 789.933 579.5 788Z" stroke="#70AD47" stroke-width="1.33333" stroke-miterlimit="8" fill="none" fill-rule="evenodd"/><path d="M216.5 765.5C216.5 763.291 219.858 761.5 224 761.5 228.142 761.5 231.5 763.291 231.5 765.5 231.5 767.709 228.142 769.5 224 769.5 219.858 769.5 216.5 767.709 216.5 765.5Z" stroke="#70AD47" stroke-width="1.33333" stroke-miterlimit="8" fill="none" fill-rule="evenodd"/><path d="M307.5 780.5C307.5 778.291 310.858 776.5 315 776.5 319.142 776.5 322.5 778.291 322.5 780.5 322.5 782.709 319.142 784.5 315 784.5 310.858 784.5 307.5 782.709 307.5 780.5Z" stroke="#70AD47" stroke-width="1.33333" stroke-miterlimit="8" fill="none" fill-rule="evenodd"/><path d="M398.5 795.5C398.5 793.291 401.858 791.5 406 791.5 410.142 791.5 413.5 793.291 413.5 795.5 413.5 797.709 410.142 799.5 406 799.5 401.858 799.5 398.5 797.709 398.5 795.5Z" stroke="#70AD47" stroke-width="1.33333" stroke-miterlimit="8" fill="none" fill-rule="evenodd"/><path d="M489.5 810.5C489.5 808.291 492.858 806.5 497 806.5 501.142 806.5 504.5 808.291 504.5 810.5 504.5 812.709 501.142 814.5 497 814.5 492.858 814.5 489.5 812.709 489.5 810.5Z" stroke="#70AD47" stroke-width="1.33333" stroke-miterlimit="8" fill="none" fill-rule="evenodd"/><path d="M103.5 722.667C103.5 719.261 106.261 716.5 109.667 716.5L165.333 716.5C168.739 716.5 171.5 719.261 171.5 722.667L171.5 747.333C171.5 750.739 168.739 753.5 165.333 753.5L109.667 753.5C106.261 753.5 103.5 750.739 103.5 747.333Z" stroke="#507E32" stroke-width="1.33333" stroke-miterlimit="8" fill="#70AD47" fill-rule="evenodd"/><text fill="#FFFFFF" font-family="Calibri,Calibri_MSFontService,sans-serif" font-weight="400" font-size="15" transform="translate(120.566 731)">ADC1<tspan x="-9.16667" y="17">LTC2320</tspan></text><path d="M216.879 765.507 136.833 765.507 136.833 758.833 138.167 758.833 138.167 764.84 137.5 764.173 216.879 764.173ZM137.5 758.833 133.5 761.5 137.5 753.5 141.5 761.5Z" fill="#70AD47"/><path d="M307.598 780.626 136.833 780.626 136.833 758.833 138.167 758.833 138.167 779.96 137.5 779.293 307.598 779.293ZM137.5 758.833 133.5 761.5 137.5 753.5 141.5 761.5Z" fill="#70AD47"/><path d="M398.316 795.746 136.833 795.746 136.833 758.833 138.167 758.833 138.167 795.079 137.5 794.413 398.316 794.413ZM137.5 758.833 133.5 761.5 137.5 753.5 141.5 761.5Z" fill="#70AD47"/><path d="M489.035 810.866 136.833 810.866 136.833 758.833 138.167 758.833 138.167 810.199 137.5 809.533 489.035 809.533ZM137.5 758.833 133.5 761.5 137.5 753.5 141.5 761.5Z" fill="#70AD47"/><path d="M12.5001 722.667C12.5001 719.261 15.261 716.5 18.6668 716.5L82.3333 716.5C85.7391 716.5 88.5001 719.261 88.5001 722.667L88.5001 747.333C88.5001 750.739 85.7391 753.5 82.3333 753.5L18.6668 753.5C15.261 753.5 12.5001 750.739 12.5001 747.333Z" stroke="#507E32" stroke-width="1.33333" stroke-miterlimit="8" fill="#70AD47" fill-rule="evenodd"/><text fill="#FFFFFF" font-family="Calibri,Calibri_MSFontService,sans-serif" font-weight="400" font-size="15" transform="translate(34.6309 731)">Level <tspan x="-14.92" y="17">Translator</tspan></text><path d="M0 0.666667-24.0006 0.666667-23.3339 0-23.3339 173.878-24.0006 173.211 115.625 173.211 115.625 174.544-24.6673 174.544-24.6673-0.666667 0-0.666667ZM115.625 173.878 112.958 169.878 120.958 173.878 112.958 177.878Z" fill="#70AD47" transform="matrix(-4.37114e-08 -1 -1 4.37114e-08 224.378 874.458)"/><path d="M0 0.666667-24.0006 0.666667-23.334 0-23.334 264.596-24.0006 263.93 115.625 263.93 115.625 265.263-24.6673 265.263-24.6673-0.666667 0-0.666667ZM115.625 264.596 112.958 260.596 120.958 264.596 112.958 268.596Z" fill="#70AD47" transform="matrix(-4.37114e-08 -1 -1 4.37114e-08 315.096 874.458)"/><path d="M0 0.666667-24.0005 0.666667-23.3338 0-23.3338 355.315-24.0005 354.648 115.625 354.648 115.625 355.982-24.6672 355.982-24.6672-0.666667 0-0.666667ZM115.625 355.315 112.958 351.315 120.958 355.315 112.958 359.315Z" fill="#70AD47" transform="matrix(-4.37114e-08 -1 -1 4.37114e-08 405.815 874.458)"/><path d="M0 0.666667-24.0007 0.666667-23.3341 0-23.3341 446.034-24.0007 445.367 115.625 445.367 115.625 446.7-24.6674 446.7-24.6674-0.666667 0-0.666667ZM115.625 446.034 112.958 442.034 120.958 446.034 112.958 450.034Z" fill="#70AD47" transform="matrix(-4.37114e-08 -1 -1 4.37114e-08 496.534 874.458)"/><path d="M0 0.666667-24.0008 0.666667-23.3341 0-23.3341 536.753-24.0008 536.086 115.625 536.086 115.625 537.419-24.6674 537.419-24.6674-0.666667 0-0.666667ZM115.625 536.753 112.958 532.753 120.958 536.753 112.958 540.753Z" fill="#70AD47" transform="matrix(-4.37114e-08 -1 -1 4.37114e-08 587.253 874.458)"/><path d="M0.666667-1.85165e-06 0.666757 32.4661-0.666576 32.4661-0.666667 1.85165e-06ZM9.01737e-05 32.4661 4.00008 29.7995 0.000104987 37.7995-3.99992 29.7995Z" fill="#70AD47" transform="matrix(1 0 0 -1 50.5001 716.299)"/><path d="M0.666667-1.85165e-06 0.666757 32.4661-0.666576 32.4661-0.666667 1.85165e-06ZM9.01737e-05 32.4661 4.00008 29.7995 0.000104987 37.7995-3.99992 29.7995Z" fill="#70AD47" transform="matrix(1 0 0 -1 674.5 716.299)"/><path d="M0.666681 5.33333 0.666757 32.4661-0.666576 32.4661-0.666652 5.33334ZM1.48132e-05 5.33333-3.99998 8.00001 0 0 4.00002 7.99999ZM9.01737e-05 32.4661 4.00008 29.7995 0.000104987 37.7995-3.99992 29.7995Z" fill="#70AD47" transform="matrix(1 0 0 -1 587.5 716.299)"/><path d="M0.666681 5.33333 0.666757 32.4661-0.666576 32.4661-0.666652 5.33334ZM1.48132e-05 5.33333-3.99998 8.00001 0 0 4.00002 7.99999ZM9.01737e-05 32.4661 4.00008 29.7995 0.000104987 37.7995-3.99992 29.7995Z" fill="#70AD47" transform="matrix(1 0 0 -1 496.5 716.299)"/><path d="M0.666681 5.33333 0.666757 32.4661-0.666576 32.4661-0.666652 5.33334ZM1.48132e-05 5.33333-3.99998 8.00001 0 0 4.00002 7.99999ZM9.01737e-05 32.4661 4.00008 29.7995 0.000104987 37.7995-3.99992 29.7995Z" fill="#70AD47" transform="matrix(1 0 0 -1 405.5 716.299)"/><path d="M0.666681 5.33333 0.666757 32.4661-0.666576 32.4661-0.666652 5.33334ZM1.48132e-05 5.33333-3.99998 8.00001 0 0 4.00002 7.99999ZM9.01737e-05 32.4661 4.00008 29.7995 0.000104987 37.7995-3.99992 29.7995Z" fill="#70AD47" transform="matrix(1 0 0 -1 315.5 716.299)"/><path d="M0.666681 5.33333 0.666757 32.4661-0.666576 32.4661-0.666652 5.33334ZM1.48132e-05 5.33333-3.99998 8.00001 0 0 4.00002 7.99999ZM9.01737e-05 32.4661 4.00008 29.7995 0.000104987 37.7995-3.99992 29.7995Z" fill="#70AD47" transform="matrix(1 0 0 -1 224.5 716.299)"/><path d="M0.666681 5.33333 0.666757 32.4661-0.666576 32.4661-0.666652 5.33334ZM1.48132e-05 5.33333-3.99998 8.00001 0 0 4.00002 7.99999ZM9.01737e-05 32.4661 4.00008 29.7995 0.000104987 37.7995-3.99992 29.7995Z" fill="#70AD47" transform="matrix(1 0 0 -1 137.5 716.299)"/><path d="M12.5001 533.667C12.5001 530.261 15.261 527.5 18.6668 527.5L82.3333 527.5C85.7391 527.5 88.5001 530.261 88.5001 533.667L88.5001 558.333C88.5001 561.739 85.7391 564.5 82.3333 564.5L18.6668 564.5C15.261 564.5 12.5001 561.739 12.5001 558.333Z" stroke="#507E32" stroke-width="1.33333" stroke-miterlimit="8" fill="#70AD47" fill-rule="evenodd"/><text fill="#FFFFFF" font-family="Calibri,Calibri_MSFontService,sans-serif" font-weight="400" transform="translate(39.5409 542)">IMU<tspan x="-21.08" y="15">ICM</tspan>-<tspan x="2.25333" y="15">42688</tspan><tspan x="32.2533" y="15">-</tspan><tspan x="35.92" y="15">P</tspan></text><path d="M103.5 533.667C103.5 530.261 106.261 527.5 109.667 527.5L173.333 527.5C176.739 527.5 179.5 530.261 179.5 533.667L179.5 558.333C179.5 561.739 176.739 564.5 173.333 564.5L109.667 564.5C106.261 564.5 103.5 561.739 103.5 558.333Z" stroke="#70AD47" stroke-width="1.33333" stroke-miterlimit="8" stroke-dasharray="4 1.33333" fill="#FFFFFF" fill-rule="evenodd"/><text font-family="Calibri,Calibri_MSFontService,sans-serif" font-weight="400" transform="translate(116.096 549)">PSRAM x2</text><path d="M0.666681 5.33333 0.666757 32.4661-0.666576 32.4661-0.666652 5.33334ZM1.48132e-05 5.33333-3.99998 8.00001 0 0 4.00002 7.99999ZM9.01737e-05 32.4661 4.00008 29.7995 0.000104987 37.7995-3.99992 29.7995Z" fill="#70AD47" transform="matrix(1 0 0 -1 141.5 602.299)"/><path d="M0.666681 5.33333 0.666757 32.4661-0.666576 32.4661-0.666652 5.33334ZM1.48132e-05 5.33333-3.99998 8.00001 0 0 4.00002 7.99999ZM9.01737e-05 32.4661 4.00008 29.7995 0.000104987 37.7995-3.99992 29.7995Z" fill="#70AD47" transform="matrix(1 0 0 -1 436.5 602.299)"/><path d="M663.167 564.5 663.167 596.966 661.833 596.966 661.833 564.5ZM662.5 596.966 666.5 594.299 662.5 602.3 658.5 594.3Z" fill="#70AD47"/><path d="M5.33334-0.666648 24.9063-0.66658 24.9063 0.666753 5.33333 0.666685ZM5.33333 1.85165e-05 7.99999 4.00003 0 0 8.00001-3.99997ZM24.9062 8.64704e-05 22.2396-3.99992 30.2396 0.000104987 22.2396 4.00008Z" fill="#70AD47" transform="matrix(-1 -8.74228e-08 -8.74228e-08 1 617.74 519.5)"/><rect x="12.5001" y="322.5" width="76" height="46" stroke="#5B9BD5" stroke-width="1.33333" stroke-miterlimit="8" fill="#FFFFFF"/><text font-family="Calibri,Calibri_MSFontService,sans-serif" font-weight="400" transform="translate(30.8776 335)">Kicker 1<tspan x="-12" y="15">Micro</tspan><tspan x="16.6667" y="15">-</tspan><tspan x="20.3333" y="15">Fit </tspan><tspan x="35.3333" y="15">3.0</tspan><tspan x="-0.833334" y="29">2x2 pins</tspan></text><rect x="12.5001" y="398.5" width="76" height="45" stroke="#5B9BD5" stroke-width="1.33333" stroke-miterlimit="8" fill="#FFFFFF"/><text font-family="Calibri,Calibri_MSFontService,sans-serif" font-weight="400" transform="translate(30.8776 410)">Kicker 2<tspan x="-12" y="15">Micro</tspan><tspan x="16.6667" y="15">-</tspan><tspan x="20.3333" y="15">Fit </tspan><tspan x="35.3333" y="15">3.0</tspan><tspan x="-0.833334" y="29">2x2 pins</tspan></text><path d="M12.5001 480.667C12.5001 477.261 15.261 474.5 18.6668 474.5L82.3333 474.5C85.7391 474.5 88.5001 477.261 88.5001 480.667L88.5001 505.333C88.5001 508.739 85.7391 511.5 82.3333 511.5L18.6668 511.5C15.261 511.5 12.5001 508.739 12.5001 505.333Z" stroke="#507E32" stroke-width="1.33333" stroke-miterlimit="8" fill="#70AD47" fill-rule="evenodd"/><text fill="#FFFFFF" font-family="Calibri,Calibri_MSFontService,sans-serif" font-weight="400" font-size="15" transform="translate(23.5409 489)">CAN PHY<tspan x="-0.58" y="17">ATA6561</tspan></text><path d="M93.8333 492.833 279.724 492.833 279.724 494.167 93.8333 494.167ZM93.8334 493.5 96.5001 497.5 88.5001 493.5 96.5001 489.5ZM279.724 493.5 277.057 489.5 285.057 493.5 277.057 497.5Z" fill="#70AD47"/><path d="M0.666685 5.33333 0.666753 24.9063-0.66658 24.9063-0.666648 5.33334ZM1.85165e-05 5.33333-3.99997 8.00001 0 0 4.00003 7.99999ZM8.64704e-05 24.9062 4.00008 22.2396 0.000104987 30.2396-3.99992 22.2396Z" fill="#70AD47" transform="matrix(1 0 0 -1 50.5001 398.74)"/><path d="M0.666685 5.33333 0.666753 24.9063-0.66658 24.9063-0.666648 5.33334ZM1.85165e-05 5.33333-3.99997 8.00001 0 0 4.00003 7.99999ZM8.64704e-05 24.9062 4.00008 22.2396 0.000104987 30.2396-3.99992 22.2396Z" fill="#70AD47" transform="matrix(1 0 0 -1 50.5001 473.74)"/><path d="M194.5 533.667C194.5 530.261 197.261 527.5 200.667 527.5L263.333 527.5C266.739 527.5 269.5 530.261 269.5 533.667L269.5 558.333C269.5 561.739 266.739 564.5 263.333 564.5L200.667 564.5C197.261 564.5 194.5 561.739 194.5 558.333Z" stroke="#507E32" stroke-width="1.33333" stroke-miterlimit="8" fill="#70AD47" fill-rule="evenodd"/><text fill="#FFFFFF" font-family="Calibri,Calibri_MSFontService,sans-serif" font-weight="400" transform="translate(202.148 549)">Config ROM</text><path d="M0.666681 5.33333 0.666757 32.4661-0.666576 32.4661-0.666652 5.33334ZM1.48132e-05 5.33333-3.99998 8.00001 0 0 4.00002 7.99999ZM9.01737e-05 32.4661 4.00008 29.7995 0.000104987 37.7995-3.99992 29.7995Z" fill="#70AD47" transform="matrix(1 0 0 -1 231.5 602.299)"/><rect x="519.5" y="353.5" width="90" height="38" stroke="#5B9BD5" stroke-width="1.33333" stroke-miterlimit="8" fill="#FFFFFF"/><text font-family="Calibri,Calibri_MSFontService,sans-serif" font-weight="400" font-size="15" transform="translate(535.617 377)">M.2 2230</text><rect x="163.5" y="406.5" width="91" height="37" stroke="#5B9BD5" stroke-width="1.33333" stroke-miterlimit="8" fill="#FFFFFF"/><text font-family="Calibri,Calibri_MSFontService,sans-serif" font-weight="400" font-size="15" transform="translate(174.552 421)">Extension 1<tspan x="9.75333" y="17">2x6</tspan><tspan x="34.42" y="17">pin</tspan><tspan x="53.0867" y="17">s</tspan></text><rect x="163.5" y="338.5" width="91" height="37" stroke="#5B9BD5" stroke-width="1.33333" stroke-miterlimit="8" fill="#FFFFFF"/><text font-family="Calibri,Calibri_MSFontService,sans-serif" font-weight="400" font-size="15" transform="translate(174.552 353)">Extension 2<tspan x="6" y="17">2x10</tspan><tspan x="38.1667" y="17">pin</tspan><tspan x="56.8333" y="17">s</tspan></text><path d="M617.5 275.167C617.5 268.171 623.171 262.5 630.167 262.5L695.833 262.5C702.829 262.5 708.5 268.171 708.5 275.167L708.5 325.833C708.5 332.829 702.829 338.5 695.833 338.5L630.167 338.5C623.171 338.5 617.5 332.829 617.5 325.833Z" stroke="#507E32" stroke-width="1.33333" stroke-miterlimit="8" fill="#70AD47" fill-rule="evenodd"/><text fill="#FFFFFF" font-family="Calibri,Calibri_MSFontService,sans-serif" font-weight="400" font-size="15" transform="translate(642.729 296)">DC/DC<tspan x="-13" y="17">Converters</tspan></text><path d="M663.167 224.5 663.167 256.966 661.833 256.966 661.833 224.5ZM662.5 256.966 666.5 254.299 662.5 262.3 658.5 254.3Z" fill="#70AD47"/><path d="M2.31456e-06-0.666667 24.9062-0.66658 24.9062 0.666753-2.31456e-06 0.666667ZM24.9062 8.64704e-05 22.2396-3.99992 30.2396 0.000104987 22.2396 4.00008Z" fill="#70AD47" transform="matrix(-1 -8.74228e-08 -8.74228e-08 1 617.74 300.5)"/><path d="M0.666681 5.33333 0.666757 32.4661-0.666576 32.4661-0.666652 5.33334ZM1.48132e-05 5.33333-3.99998 8.00001 0 0 4.00002 7.99999ZM9.01737e-05 32.4661 4.00008 29.7995 0.000104987 37.7995-3.99992 29.7995Z" fill="#70AD47" transform="matrix(1 0 0 -1 88.5001 262.3)"/><path d="M480.833 469.225 480.833 371.833 513.966 371.833 513.966 373.167 481.5 373.167 482.167 372.5 482.167 469.225ZM481.5 469.225 485.5 466.559 481.5 474.559 477.5 466.559ZM513.966 372.5 511.3 368.5 519.3 372.5 511.3 376.5Z" fill="#70AD47"/><path d="M5.33337-0.666667 117.845-0.666667 117.845 62.7057 116.512 62.7057 116.512 0 117.178 0.666667 5.33337 0.666667ZM5.33333 0 8 4 0 0 8-4ZM117.178 62.7057 121.178 60.0391 117.178 68.0391 113.178 60.0391Z" fill="#70AD47" transform="matrix(-4.37114e-08 -1 -1 4.37114e-08 322.539 474.678)"/><path d="M5.33334-0.666667 49.806-0.666667 49.806 40.026 48.4726 40.026 48.4726 0 49.1393 0.666667 5.33334 0.666667ZM5.33333 0 8 4 0 0 8-4ZM49.1393 40.026 53.1393 37.3594 49.1393 45.3594 45.1393 37.3594Z" fill="#70AD47" transform="matrix(-4.37114e-08 -1 -1 4.37114e-08 299.859 474.639)"/><path d="M5.33324-0.666667 193.444-0.666667 193.444 176.104 192.111 176.104 192.111 0 192.777 0.666667 5.33324 0.666667ZM5.33333 0 8 4 0 0 8-4ZM192.777 176.104 196.777 173.437 192.777 181.437 188.777 173.437Z" fill="#70AD47" transform="matrix(-4.37114e-08 -1 -1 4.37114e-08 344.938 474.277)"/><path d="M5.3322-0.666667 269.043-0.666667 269.043 198.784 267.71 198.784 267.71 0 268.376 0.666667 5.3322 0.666667ZM5.33333 0 8 4 0 0 8-4ZM268.376 198.784 272.376 196.117 268.376 204.117 264.376 196.117Z" fill="#70AD47" transform="matrix(-4.37114e-08 -1 -1 4.37114e-08 367.617 473.876)"/><path d="M0.666669 5.33323 0.666769 244.143-0.666564 244.143-0.666664 5.33323ZM2.24442e-06 5.33333-4 8 0 0 4 8ZM0.000102742 244.143 4.0001 241.477 0.000104987 249.477-3.9999 241.477Z" fill="#70AD47" transform="matrix(1 0 0 -1 436.5 473.977)"/><rect x="496.5" y="186.5" width="91" height="38" stroke="#5B9BD5" stroke-width="1.33333" stroke-miterlimit="8" fill="#FFFFFF"/><text font-family="Calibri,Calibri_MSFontService,sans-serif" font-weight="400" font-size="15" transform="translate(506.437 202)">Camera <tspan x="49.3333" y="0">0/1</tspan><tspan x="1" y="17">FPC</tspan><tspan x="26.3333" y="17">15 pins</tspan></text><path d="M457.833 468.644 457.833 281.238 541.659 281.238 540.992 281.904 540.992 229.833 542.326 229.833 542.326 282.571 458.5 282.571 459.167 281.904 459.167 468.644ZM458.5 468.643 462.5 465.977 458.5 473.977 454.5 465.977ZM541.659 229.833 537.659 232.5 541.659 224.5 545.659 232.5Z" fill="#70AD47"/><text font-family="Calibri,Calibri_MSFontService,sans-serif" font-weight="400" transform="translate(583.19 292)">Loads<tspan x="-105.905" y="46">USB2.0,</tspan><tspan x="-92.7387" y="61">PCIe,</tspan><tspan x="-97.572" y="75">GPIOs</tspan><tspan x="-90.559" y="-45">MIPI CSI</tspan><tspan x="-188.864" y="-45">USB2.0</tspan><tspan x="-408.408" y="-68">USB2.0, USB3.0, DP</tspan><tspan x="-484.007" y="-45">CC, SBU</tspan><tspan x="-406.221" y="8">DP AUX, HPD</tspan><tspan x="-317.689" y="53">I2S, I2C, GPIOs</tspan><tspan x="-317.689" y="113">SPI, UART, </tspan><tspan x="-317.689" y="128">I2C, GPIOs</tspan><tspan x="-484.007" y="196">CAN, (UART)</tspan><tspan x="-529.366" y="95">CAN</tspan><tspan x="-529.366" y="170">CAN</tspan><tspan x="-347.929" y="295">QSPI</tspan><tspan x="-438.647" y="295">QSPI x2</tspan><tspan x="-529.366" y="295">SPI</tspan></text><path d="M0.666681 5.33333 0.666757 32.4661-0.666576 32.4661-0.666652 5.33334ZM1.48132e-05 5.33333-3.99998 8.00001 0 0 4.00002 7.99999ZM9.01737e-05 32.4661 4.00008 29.7995 0.000104987 37.7995-3.99992 29.7995Z" fill="#70AD47" transform="matrix(1 0 0 -1 50.5001 602.299)"/><text font-family="Calibri,Calibri_MSFontService,sans-serif" font-weight="400" transform="translate(681.295 700)">I2C<tspan x="-90.7188" y="0">PWM</tspan><tspan x="-181.437" y="0">PWM</tspan><tspan x="-272.156" y="0">PWM</tspan><tspan x="-453.594" y="0">PWM</tspan><tspan x="-362.875" y="0">PWM</tspan></text><path d="M511.5 419.833C511.5 416.336 514.336 413.5 517.833 413.5L573.167 413.5C576.664 413.5 579.5 416.336 579.5 419.833L579.5 445.167C579.5 448.664 576.664 451.5 573.167 451.5L517.833 451.5C514.336 451.5 511.5 448.664 511.5 445.167Z" stroke="#507E32" stroke-width="1.33333" stroke-miterlimit="8" fill="#70AD47" fill-rule="evenodd"/><text fill="#FFFFFF" font-family="Calibri,Calibri_MSFontService,sans-serif" font-weight="400" font-size="14" transform="translate(529.464 429)">ADC3<tspan font-size="13" x="-13.9133" y="16">ADS1015</tspan><tspan font-size="9" x="35.42" y="12">[1</tspan><tspan font-size="9" x="42.5867" y="12">]</tspan></text><path d="M0.666691 5.33333 0.666747 17.3463-0.666586 17.3464-0.666642 5.33334ZM2.46886e-05 5.33333-3.99996 8.00002 0 0 4.00004 7.99998ZM8.02983e-05 17.3464 4.00007 14.6797 0.000104987 22.6797-3.99993 14.6797Z" fill="#70AD47" transform="matrix(1 0 0 -1 545.5 474.18)"/><text font-family="Calibri,Calibri_MSFontService,sans-serif" font-weight="400" transform="translate(560.337 466)">I2C</text><path d="M0.666671 5.33337 0.666768 130.745-0.666566 130.745-0.666663 5.33337ZM4.11477e-06 5.33333-3.99999 8 0 0 4.00001 8ZM0.000100872 130.745 4.0001 128.078 0.000104987 136.078-3.9999 128.078Z" fill="#70AD47" transform="matrix(1 0 0 -1 662.5 474.578)"/><text font-family="Calibri,Calibri_MSFontService,sans-serif" font-weight="400" transform="translate(439.378 587)">SPI, UART, (I2S), GPIOs<tspan x="149.458" y="-166">[1] TLA2024</tspan><tspan x="165.458" y="-151">is used</tspan><tspan x="165.458" y="-137">in DVT R1</tspan></text></g></svg>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   version="1.0"
+   width="186.32298mm"
+   height="190.73601mm"
+   id="svg984"
+   sodipodi:docname="Signal-routing-block-diagram.svg"
+   inkscape:version="0.92.3 (2405546, 2018-03-11)">
+  <metadata
+     id="metadata988">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title></dc:title>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <sodipodi:namedview
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1"
+     objecttolerance="10"
+     gridtolerance="10"
+     guidetolerance="10"
+     inkscape:pageopacity="0"
+     inkscape:pageshadow="2"
+     inkscape:window-width="640"
+     inkscape:window-height="480"
+     id="namedview986"
+     showgrid="false"
+     fit-margin-top="1"
+     fit-margin-left="1"
+     fit-margin-right="1"
+     fit-margin-bottom="1"
+     inkscape:document-units="mm"
+     inkscape:current-layer="svg984" />
+  <defs
+     id="defs6">
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipEmfPath1">
+      <path
+         d="M 3.0398421,1.4399252 H 703.00349 V 718.52268 H 3.0398421 Z"
+         id="path2"
+         inkscape:connector-curvature="0" />
+    </clipPath>
+    <pattern
+       id="EMFhbasepattern"
+       patternUnits="userSpaceOnUse"
+       width="6"
+       height="6"
+       x="0"
+       y="0" />
+  </defs>
+  <path
+     style="fill:#70ad47;fill-opacity:1;fill-rule:evenodd;stroke:none"
+     d="m 4.4494928,432.86724 c 0,-6.95964 5.6397072,-12.59935 12.5993462,-12.59935 H 687.21403 c 6.95964,0 12.55935,5.63971 12.55935,12.59935 v 50.35738 c 0,6.95964 -5.59971,12.55935 -12.55935,12.55935 H 17.048839 c -6.959639,0 -12.5993462,-5.59971 -12.5993462,-12.55935 z"
+     id="path8"
+     inkscape:connector-curvature="0" />
+  <path
+     style="fill:none;stroke:#507e32;stroke-width:1.31993139px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:8;stroke-dasharray:none;stroke-opacity:1"
+     clip-path="url(#clipEmfPath1)"
+     d="m 5.1997299,433.61748 c 0,-6.95964 5.6397071,-12.59935 12.5993461,-12.59935 H 687.96427 c 6.95964,0 12.55935,5.63971 12.55935,12.59935 v 50.35738 c 0,6.95964 -5.59971,12.55935 -12.55935,12.55935 H 17.799076 c -6.959639,0 -12.5993461,-5.59971 -12.5993461,-12.55935 z"
+     id="path10"
+     inkscape:connector-curvature="0"
+     transform="translate(-0.75023713,-0.75023713)" />
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-size:14.75px;line-height:125%;font-family:Calibri;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     x="336.03558"
+     y="454.26614"
+     id="text16"><tspan
+       sodipodi:role="line"
+       x="336.03558"
+       y="454.26614"
+       id="tspan14"><tspan
+         dx="0"
+         dy="0"
+         style="font-style:normal;font-variant:normal;font-weight:400;font-size:14.75px;font-family:Calibri;fill:#ffffff"
+         id="tspan12">FPGA</tspan></tspan></text>
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-size:14.75px;line-height:125%;font-family:Calibri;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     x="295.71765"
+     y="471.8652"
+     id="text22"><tspan
+       sodipodi:role="line"
+       x="295.71765"
+       y="471.8652"
+       id="tspan20"><tspan
+         dx="0"
+         dy="0"
+         style="font-style:normal;font-variant:normal;font-weight:400;font-size:14.75px;font-family:Calibri;fill:#ffffff"
+         id="tspan18">10CL025YU256xxG</tspan></tspan></text>
+  <path
+     style="fill:#70ad47;fill-opacity:1;fill-rule:evenodd;stroke:none"
+     d="m 276.59535,306.91378 c 0,-8.33957 6.77965,-15.11921 15.11922,-15.11921 h 271.98587 c 8.35957,0 15.11922,6.77964 15.11922,15.11921 v 60.47686 c 0,8.35956 -6.75965,15.11921 -15.11922,15.11921 H 291.71457 c -8.33957,0 -15.11922,-6.75965 -15.11922,-15.11921 z"
+     id="path24"
+     inkscape:connector-curvature="0" />
+  <path
+     style="fill:none;stroke:#507e32;stroke-width:1.33993042px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:8;stroke-dasharray:none;stroke-opacity:1"
+     d="m 276.59535,306.91378 c 0,-8.33957 6.77965,-15.11921 15.11922,-15.11921 h 271.98587 c 8.35957,0 15.11922,6.77964 15.11922,15.11921 v 60.47686 c 0,8.35956 -6.75965,15.11921 -15.11922,15.11921 H 291.71457 c -8.33957,0 -15.11922,-6.75965 -15.11922,-15.11921 z"
+     id="path26"
+     inkscape:connector-curvature="0" />
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-size:14.75px;line-height:125%;font-family:Calibri;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     x="398.16129"
+     y="333.31409"
+     id="text32"><tspan
+       sodipodi:role="line"
+       x="398.16129"
+       y="333.31409"
+       id="tspan30"><tspan
+         dx="0"
+         dy="0"
+         style="font-style:normal;font-variant:normal;font-weight:400;font-size:14.75px;font-family:Calibri;fill:#ffffff"
+         id="tspan28">SO</tspan></tspan></text>
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-size:14.75px;line-height:125%;font-family:Calibri;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     x="414.64041"
+     y="333.31409"
+     id="text38"><tspan
+       sodipodi:role="line"
+       x="414.64041"
+       y="333.31409"
+       id="tspan36"><tspan
+         dx="0"
+         dy="0"
+         style="font-style:normal;font-variant:normal;font-weight:400;font-size:14.75px;font-family:Calibri;fill:#ffffff"
+         id="tspan34">-</tspan></tspan></text>
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-size:14.75px;line-height:125%;font-family:Calibri;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     x="419.12018"
+     y="333.31409"
+     id="text44"><tspan
+       sodipodi:role="line"
+       x="419.12018"
+       y="333.31409"
+       id="tspan42"><tspan
+         dx="0"
+         dy="0"
+         style="font-style:normal;font-variant:normal;font-weight:400;font-size:14.75px;font-family:Calibri;fill:#ffffff"
+         id="tspan40">DIMM</tspan></tspan></text>
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-size:14.75px;line-height:125%;font-family:Calibri;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     x="391.12164"
+     y="350.91318"
+     id="text50"><tspan
+       sodipodi:role="line"
+       x="391.12164"
+       y="350.91318"
+       id="tspan48"><tspan
+         dx="0"
+         dy="0"
+         style="font-style:normal;font-variant:normal;font-weight:400;font-size:14.75px;font-family:Calibri;fill:#ffffff"
+         id="tspan46">Jetson Nano</tspan></tspan></text>
+  <path
+     style="fill:#70ad47;fill-opacity:1;fill-rule:evenodd;stroke:none"
+     d="m 178.20047,539.86168 c 0,-3.47982 2.83985,-6.31967 6.31967,-6.31967 h 63.03672 c 3.51982,0 6.31967,2.83985 6.31967,6.31967 v 25.27869 c 0,3.51982 -2.79985,6.31967 -6.31967,6.31967 h -63.03672 c -3.47982,0 -6.31967,-2.79985 -6.31967,-6.31967 z"
+     id="path52"
+     inkscape:connector-curvature="0" />
+  <path
+     style="fill:none;stroke:#507e32;stroke-width:1.31993139px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:8;stroke-dasharray:none;stroke-opacity:1"
+     d="m 178.20047,539.86168 c 0,-3.47982 2.83985,-6.31967 6.31967,-6.31967 h 63.03672 c 3.51982,0 6.31967,2.83985 6.31967,6.31967 v 25.27869 c 0,3.51982 -2.79985,6.31967 -6.31967,6.31967 h -63.03672 c -3.47982,0 -6.31967,-2.79985 -6.31967,-6.31967 z"
+     id="path54"
+     inkscape:connector-curvature="0" />
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-size:14.75px;line-height:125%;font-family:Calibri;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     x="205.16756"
+     y="548.75989"
+     id="text60"><tspan
+       sodipodi:role="line"
+       x="205.16756"
+       y="548.75989"
+       id="tspan58"><tspan
+         dx="0"
+         dy="0"
+         style="font-style:normal;font-variant:normal;font-weight:400;font-size:14.75px;font-family:Calibri;fill:#ffffff"
+         id="tspan56">MD</tspan></tspan></text>
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-size:14.75px;line-height:125%;font-family:Calibri;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     x="188.36844"
+     y="566.35901"
+     id="text66"><tspan
+       sodipodi:role="line"
+       x="188.36844"
+       y="566.35901"
+       id="tspan64"><tspan
+         dx="0"
+         dy="0"
+         style="font-style:normal;font-variant:normal;font-weight:400;font-size:14.75px;font-family:Calibri;fill:#ffffff"
+         id="tspan62">DRV8312</tspan></tspan></text>
+  <path
+     style="fill:#70ad47;fill-opacity:1;fill-rule:evenodd;stroke:none"
+     d="m 609.05809,306.91378 c 0,-8.31957 6.79964,-15.11921 15.11921,-15.11921 h 60.47686 c 8.35957,0 15.11922,6.79964 15.11922,15.11921 v 60.47686 c 0,8.35956 -6.75965,15.11921 -15.11922,15.11921 H 624.1773 c -8.31957,0 -15.11921,-6.75965 -15.11921,-15.11921 z"
+     id="path68"
+     inkscape:connector-curvature="0" />
+  <path
+     style="fill:none;stroke:#507e32;stroke-width:1.31993139px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:8;stroke-dasharray:none;stroke-opacity:1"
+     clip-path="url(#clipEmfPath1)"
+     d="m 609.80833,307.66402 c 0,-8.31957 6.79964,-15.11921 15.11921,-15.11921 h 60.47686 c 8.35957,0 15.11922,6.79964 15.11922,15.11921 v 60.47686 c 0,8.35956 -6.75965,15.11921 -15.11922,15.11921 h -60.47686 c -8.31957,0 -15.11921,-6.75965 -15.11921,-15.11921 z"
+     id="path70"
+     inkscape:connector-curvature="0"
+     transform="translate(-0.75023713,-0.75023713)" />
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-size:14.75px;line-height:125%;font-family:Calibri;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     x="624.21979"
+     y="333.31409"
+     id="text76"><tspan
+       sodipodi:role="line"
+       x="624.21979"
+       y="333.31409"
+       id="tspan74"><tspan
+         dx="0"
+         dy="0"
+         style="font-style:normal;font-variant:normal;font-weight:400;font-size:14.75px;font-family:Calibri;fill:#ffffff"
+         id="tspan72">GreenPAK</tspan></tspan></text>
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-size:14.75px;line-height:125%;font-family:Calibri;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     x="619.89996"
+     y="350.91318"
+     id="text82"><tspan
+       sodipodi:role="line"
+       x="619.89996"
+       y="350.91318"
+       id="tspan80"><tspan
+         dx="0"
+         dy="0"
+         style="font-style:normal;font-variant:normal;font-weight:400;font-size:14.75px;font-family:Calibri;fill:#ffffff"
+         id="tspan78">SLG46826G</tspan></tspan></text>
+  <path
+     style="fill:#70ad47;fill-opacity:1;fill-rule:evenodd;stroke:none"
+     d="m 4.4494928,86.425235 c 0,-3.479819 2.8198536,-6.299673 6.2996732,-6.299673 H 149.35196 c 3.47982,0 6.28968,2.819854 6.28968,6.299673 v 25.168685 c 0,3.47982 -2.80986,6.28968 -6.28968,6.28968 H 10.749166 c -3.4798196,0 -6.2996732,-2.80986 -6.2996732,-6.28968 z"
+     id="path84"
+     inkscape:connector-curvature="0" />
+  <path
+     style="fill:none;stroke:#507e32;stroke-width:1.3299309px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:8;stroke-dasharray:none;stroke-opacity:1"
+     clip-path="url(#clipEmfPath1)"
+     d="m 5.1997299,87.175472 c 0,-3.479819 2.8198536,-6.299673 6.2996731,-6.299673 H 150.1022 c 3.47982,0 6.28968,2.819854 6.28968,6.299673 v 25.168688 c 0,3.47982 -2.80986,6.28968 -6.28968,6.28968 H 11.499403 c -3.4798195,0 -6.2996731,-2.80986 -6.2996731,-6.28968 z"
+     id="path86"
+     inkscape:connector-curvature="0"
+     transform="translate(-0.75023713,-0.75023713)" />
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-size:14.75px;line-height:125%;font-family:Calibri;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     x="57.980469"
+     y="95.189758"
+     id="text92"><tspan
+       sodipodi:role="line"
+       x="57.980469"
+       y="95.189758"
+       id="tspan90"><tspan
+         dx="0"
+         dy="0"
+         style="font-style:normal;font-variant:normal;font-weight:400;font-size:14.75px;font-family:Calibri;fill:#ffffff"
+         id="tspan88">USB PD</tspan></tspan></text>
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-size:14.75px;line-height:125%;font-family:Calibri;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     x="21.982334"
+     y="112.78884"
+     id="text98"><tspan
+       sodipodi:role="line"
+       x="21.982334"
+       y="112.78884"
+       id="tspan96"><tspan
+         dx="0"
+         dy="0"
+         style="font-style:normal;font-variant:normal;font-weight:400;font-size:14.75px;font-family:Calibri;fill:#ffffff"
+         id="tspan94">CYPD5125</tspan></tspan></text>
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-size:14.75px;line-height:125%;font-family:Calibri;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     x="83.899117"
+     y="112.78884"
+     id="text104"><tspan
+       sodipodi:role="line"
+       x="83.899117"
+       y="112.78884"
+       id="tspan102"><tspan
+         dx="0"
+         dy="0"
+         style="font-style:normal;font-variant:normal;font-weight:400;font-size:14.75px;font-family:Calibri;fill:#ffffff"
+         id="tspan100">-</tspan></tspan></text>
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-size:14.75px;line-height:125%;font-family:Calibri;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     x="88.378883"
+     y="112.78884"
+     id="text110"><tspan
+       sodipodi:role="line"
+       x="88.378883"
+       y="112.78884"
+       id="tspan108"><tspan
+         dx="0"
+         dy="0"
+         style="font-style:normal;font-variant:normal;font-weight:400;font-size:14.75px;font-family:Calibri;fill:#ffffff"
+         id="tspan106">40LQXIT</tspan></tspan></text>
+  <path
+     style="fill:#ffffff;fill-opacity:1;fill-rule:evenodd;stroke:none"
+     d="M 389.86947,4.4494928 V 42.207532 h 75.67607 V 4.4494928 Z"
+     id="path112"
+     inkscape:connector-curvature="0" />
+  <path
+     style="fill:none;stroke:#5b9bd5;stroke-width:1.33993042px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:8;stroke-dasharray:none;stroke-opacity:1"
+     clip-path="url(#clipEmfPath1)"
+     d="m 390.61971,5.1997299 h 75.67607 V 42.957769 h -75.67607 z"
+     id="path114"
+     inkscape:connector-curvature="0"
+     transform="translate(-0.75023713,-0.75023713)" />
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-size:14.75px;line-height:125%;font-family:Calibri;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     x="393.39819"
+     y="19.59474"
+     id="text120"><tspan
+       sodipodi:role="line"
+       x="393.39819"
+       y="19.59474"
+       id="tspan118"><tspan
+         dx="0"
+         dy="0"
+         style="font-style:normal;font-variant:normal;font-weight:400;font-size:14.75px;font-family:Calibri;fill:#000000"
+         id="tspan116">USB Type</tspan></tspan></text>
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-size:14.75px;line-height:125%;font-family:Calibri;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     x="449.71527"
+     y="19.59474"
+     id="text126"><tspan
+       sodipodi:role="line"
+       x="449.71527"
+       y="19.59474"
+       id="tspan124"><tspan
+         dx="0"
+         dy="0"
+         style="font-style:normal;font-variant:normal;font-weight:400;font-size:14.75px;font-family:Calibri;fill:#000000"
+         id="tspan122">-</tspan></tspan></text>
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-size:14.75px;line-height:125%;font-family:Calibri;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     x="454.19504"
+     y="19.59474"
+     id="text132"><tspan
+       sodipodi:role="line"
+       x="454.19504"
+       y="19.59474"
+       id="tspan130"><tspan
+         dx="0"
+         dy="0"
+         style="font-style:normal;font-variant:normal;font-weight:400;font-size:14.75px;font-family:Calibri;fill:#000000"
+         id="tspan128">C</tspan></tspan></text>
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-size:14.75px;line-height:125%;font-family:Calibri;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     x="409.71735"
+     y="37.193829"
+     id="text138"><tspan
+       sodipodi:role="line"
+       x="409.71735"
+       y="37.193829"
+       id="tspan136"><tspan
+         dx="0"
+         dy="0"
+         style="font-style:normal;font-variant:normal;font-weight:400;font-size:14.75px;font-family:Calibri;fill:#000000"
+         id="tspan134">Port 1</tspan></tspan></text>
+  <path
+     style="fill:#ffffff;fill-opacity:1;fill-rule:evenodd;stroke:none"
+     d="M 4.4494928,4.4494928 V 42.207532 H 155.64164 V 4.4494928 Z"
+     id="path140"
+     inkscape:connector-curvature="0" />
+  <path
+     style="fill:none;stroke:#5b9bd5;stroke-width:1.3299309px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:8;stroke-dasharray:none;stroke-opacity:1"
+     clip-path="url(#clipEmfPath1)"
+     d="M 5.1997299,5.1997299 H 156.39188 V 42.957769 H 5.1997299 Z"
+     id="path142"
+     inkscape:connector-curvature="0"
+     transform="translate(-0.75023713,-0.75023713)" />
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-size:14.75px;line-height:125%;font-family:Calibri;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     x="45.747768"
+     y="19.59474"
+     id="text148"><tspan
+       sodipodi:role="line"
+       x="45.747768"
+       y="19.59474"
+       id="tspan146"><tspan
+         dx="0"
+         dy="0"
+         style="font-style:normal;font-variant:normal;font-weight:400;font-size:14.75px;font-family:Calibri;fill:#000000"
+         id="tspan144">USB Type</tspan></tspan></text>
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-size:14.75px;line-height:125%;font-family:Calibri;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     x="102.06484"
+     y="19.59474"
+     id="text154"><tspan
+       sodipodi:role="line"
+       x="102.06484"
+       y="19.59474"
+       id="tspan152"><tspan
+         dx="0"
+         dy="0"
+         style="font-style:normal;font-variant:normal;font-weight:400;font-size:14.75px;font-family:Calibri;fill:#000000"
+         id="tspan150">-</tspan></tspan></text>
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-size:14.75px;line-height:125%;font-family:Calibri;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     x="106.54461"
+     y="19.59474"
+     id="text160"><tspan
+       sodipodi:role="line"
+       x="106.54461"
+       y="19.59474"
+       id="tspan158"><tspan
+         dx="0"
+         dy="0"
+         style="font-style:normal;font-variant:normal;font-weight:400;font-size:14.75px;font-family:Calibri;fill:#000000"
+         id="tspan156">C</tspan></tspan></text>
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-size:14.75px;line-height:125%;font-family:Calibri;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     x="62.066921"
+     y="37.193829"
+     id="text166"><tspan
+       sodipodi:role="line"
+       x="62.066921"
+       y="37.193829"
+       id="tspan164"><tspan
+         dx="0"
+         dy="0"
+         style="font-style:normal;font-variant:normal;font-weight:400;font-size:14.75px;font-family:Calibri;fill:#000000"
+         id="tspan162">Port 2</tspan></tspan></text>
+  <path
+     style="fill:#ffffff;fill-opacity:1;fill-rule:evenodd;stroke:none"
+     d="M 609.05809,4.4494928 V 42.207532 h 90.71529 V 4.4494928 Z"
+     id="path168"
+     inkscape:connector-curvature="0" />
+  <path
+     style="fill:none;stroke:#5b9bd5;stroke-width:1.31993139px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:8;stroke-dasharray:none;stroke-opacity:1"
+     clip-path="url(#clipEmfPath1)"
+     d="m 609.80833,5.1997299 h 90.71529 V 42.957769 h -90.71529 z"
+     id="path170"
+     inkscape:connector-curvature="0"
+     transform="translate(-0.75023713,-0.75023713)" />
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-size:14.75px;line-height:125%;font-family:Calibri;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     x="639.64227"
+     y="28.394283"
+     id="text176"><tspan
+       sodipodi:role="line"
+       x="639.64227"
+       y="28.394283"
+       id="tspan174"><tspan
+         dx="0"
+         dy="0"
+         style="font-style:normal;font-variant:normal;font-weight:400;font-size:14.75px;font-family:Calibri;fill:#000000"
+         id="tspan172">XT60</tspan></tspan></text>
+  <path
+     style="fill:#ffffff;fill-opacity:1;fill-rule:evenodd;stroke:none"
+     d="m 268.91575,646.97612 v 45.43764 h 75.67607 v -45.43764 z"
+     id="path178"
+     inkscape:connector-curvature="0" />
+  <path
+     style="fill:none;stroke:#5b9bd5;stroke-width:1.31993139px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:8;stroke-dasharray:none;stroke-opacity:1"
+     d="m 268.91575,646.97612 h 75.67607 v 45.43764 h -75.67607 z"
+     id="path180"
+     inkscape:connector-curvature="0" />
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;line-height:125%;font-family:Calibri;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     x="286.84872"
+     y="659.3725"
+     id="text186"><tspan
+       sodipodi:role="line"
+       x="286.84872"
+       y="659.3725"
+       id="tspan184"><tspan
+         dx="0"
+         dy="0"
+         style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;font-family:Calibri;fill:#000000"
+         id="tspan182">Motor 2</tspan></tspan></text>
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;line-height:125%;font-family:Calibri;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     x="275.48932"
+     y="673.77179"
+     id="text192"><tspan
+       sodipodi:role="line"
+       x="275.48932"
+       y="673.77179"
+       id="tspan190"><tspan
+         dx="0"
+         dy="0"
+         style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;font-family:Calibri;fill:#000000"
+         id="tspan188">Micro</tspan></tspan></text>
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;line-height:125%;font-family:Calibri;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     x="304.12784"
+     y="673.77179"
+     id="text198"><tspan
+       sodipodi:role="line"
+       x="304.12784"
+       y="673.77179"
+       id="tspan196"><tspan
+         dx="0"
+         dy="0"
+         style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;font-family:Calibri;fill:#000000"
+         id="tspan194">-</tspan></tspan></text>
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;line-height:125%;font-family:Calibri;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     x="307.80765"
+     y="673.77179"
+     id="text204"><tspan
+       sodipodi:role="line"
+       x="307.80765"
+       y="673.77179"
+       id="tspan202"><tspan
+         dx="0"
+         dy="0"
+         style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;font-family:Calibri;fill:#000000"
+         id="tspan200">Fit 3.0</tspan></tspan></text>
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;line-height:125%;font-family:Calibri;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     x="287.00873"
+     y="688.17102"
+     id="text210"><tspan
+       sodipodi:role="line"
+       x="287.00873"
+       y="688.17102"
+       id="tspan208"><tspan
+         dx="0"
+         dy="0"
+         style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;font-family:Calibri;fill:#000000"
+         id="tspan206">2x4 pins</tspan></tspan></text>
+  <path
+     style="fill:#ffffff;fill-opacity:1;fill-rule:evenodd;stroke:none"
+     d="m 178.20047,646.97612 v 45.43764 h 75.67606 v -45.43764 z"
+     id="path212"
+     inkscape:connector-curvature="0" />
+  <path
+     style="fill:none;stroke:#5b9bd5;stroke-width:1.31993139px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:8;stroke-dasharray:none;stroke-opacity:1"
+     d="m 178.20047,646.97612 h 75.67606 v 45.43764 h -75.67606 z"
+     id="path214"
+     inkscape:connector-curvature="0" />
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;line-height:125%;font-family:Calibri;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     x="196.13472"
+     y="659.3725"
+     id="text220"><tspan
+       sodipodi:role="line"
+       x="196.13472"
+       y="659.3725"
+       id="tspan218"><tspan
+         dx="0"
+         dy="0"
+         style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;font-family:Calibri;fill:#000000"
+         id="tspan216">Motor 1</tspan></tspan></text>
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;line-height:125%;font-family:Calibri;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     x="184.7753"
+     y="673.77179"
+     id="text226"><tspan
+       sodipodi:role="line"
+       x="184.7753"
+       y="673.77179"
+       id="tspan224"><tspan
+         dx="0"
+         dy="0"
+         style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;font-family:Calibri;fill:#000000"
+         id="tspan222">Micro</tspan></tspan></text>
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;line-height:125%;font-family:Calibri;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     x="213.41382"
+     y="673.77179"
+     id="text232"><tspan
+       sodipodi:role="line"
+       x="213.41382"
+       y="673.77179"
+       id="tspan230"><tspan
+         dx="0"
+         dy="0"
+         style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;font-family:Calibri;fill:#000000"
+         id="tspan228">-</tspan></tspan></text>
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;line-height:125%;font-family:Calibri;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     x="217.09363"
+     y="673.77179"
+     id="text238"><tspan
+       sodipodi:role="line"
+       x="217.09363"
+       y="673.77179"
+       id="tspan236"><tspan
+         dx="0"
+         dy="0"
+         style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;font-family:Calibri;fill:#000000"
+         id="tspan234">Fit 3.0</tspan></tspan></text>
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;line-height:125%;font-family:Calibri;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     x="196.29471"
+     y="688.17102"
+     id="text244"><tspan
+       sodipodi:role="line"
+       x="196.29471"
+       y="688.17102"
+       id="tspan242"><tspan
+         dx="0"
+         dy="0"
+         style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;font-family:Calibri;fill:#000000"
+         id="tspan240">2x4 pins</tspan></tspan></text>
+  <path
+     style="fill:#70ad47;fill-opacity:1;fill-rule:evenodd;stroke:none"
+     d="m 268.91575,539.86168 c 0,-3.47982 2.83986,-6.31967 6.31968,-6.31967 h 63.03672 c 3.51982,0 6.31967,2.83985 6.31967,6.31967 v 25.27869 c 0,3.51982 -2.79985,6.31967 -6.31967,6.31967 h -63.03672 c -3.47982,0 -6.31968,-2.79985 -6.31968,-6.31967 z"
+     id="path246"
+     inkscape:connector-curvature="0" />
+  <path
+     style="fill:none;stroke:#507e32;stroke-width:1.31993139px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:8;stroke-dasharray:none;stroke-opacity:1"
+     d="m 268.91575,539.86168 c 0,-3.47982 2.83986,-6.31967 6.31968,-6.31967 h 63.03672 c 3.51982,0 6.31967,2.83985 6.31967,6.31967 v 25.27869 c 0,3.51982 -2.79985,6.31967 -6.31967,6.31967 h -63.03672 c -3.47982,0 -6.31968,-2.79985 -6.31968,-6.31967 z"
+     id="path248"
+     inkscape:connector-curvature="0" />
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-size:14.75px;line-height:125%;font-family:Calibri;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     x="295.88159"
+     y="548.75989"
+     id="text254"><tspan
+       sodipodi:role="line"
+       x="295.88159"
+       y="548.75989"
+       id="tspan252"><tspan
+         dx="0"
+         dy="0"
+         style="font-style:normal;font-variant:normal;font-weight:400;font-size:14.75px;font-family:Calibri;fill:#ffffff"
+         id="tspan250">MD</tspan></tspan></text>
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-size:14.75px;line-height:125%;font-family:Calibri;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     x="279.08246"
+     y="566.35901"
+     id="text260"><tspan
+       sodipodi:role="line"
+       x="279.08246"
+       y="566.35901"
+       id="tspan258"><tspan
+         dx="0"
+         dy="0"
+         style="font-style:normal;font-variant:normal;font-weight:400;font-size:14.75px;font-family:Calibri;fill:#ffffff"
+         id="tspan256">DRV8312</tspan></tspan></text>
+  <path
+     style="fill:#ffffff;fill-opacity:1;fill-rule:evenodd;stroke:none"
+     d="m 359.63104,646.97612 v 45.43764 h 75.67607 v -45.43764 z"
+     id="path262"
+     inkscape:connector-curvature="0" />
+  <path
+     style="fill:none;stroke:#5b9bd5;stroke-width:1.31993139px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:8;stroke-dasharray:none;stroke-opacity:1"
+     d="m 359.63104,646.97612 h 75.67607 v 45.43764 h -75.67607 z"
+     id="path264"
+     inkscape:connector-curvature="0" />
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;line-height:125%;font-family:Calibri;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     x="377.56277"
+     y="659.3725"
+     id="text270"><tspan
+       sodipodi:role="line"
+       x="377.56277"
+       y="659.3725"
+       id="tspan268"><tspan
+         dx="0"
+         dy="0"
+         style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;font-family:Calibri;fill:#000000"
+         id="tspan266">Motor 3</tspan></tspan></text>
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;line-height:125%;font-family:Calibri;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     x="366.20337"
+     y="673.77179"
+     id="text276"><tspan
+       sodipodi:role="line"
+       x="366.20337"
+       y="673.77179"
+       id="tspan274"><tspan
+         dx="0"
+         dy="0"
+         style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;font-family:Calibri;fill:#000000"
+         id="tspan272">Micro</tspan></tspan></text>
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;line-height:125%;font-family:Calibri;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     x="394.84186"
+     y="673.77179"
+     id="text282"><tspan
+       sodipodi:role="line"
+       x="394.84186"
+       y="673.77179"
+       id="tspan280"><tspan
+         dx="0"
+         dy="0"
+         style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;font-family:Calibri;fill:#000000"
+         id="tspan278">-</tspan></tspan></text>
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;line-height:125%;font-family:Calibri;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     x="398.5217"
+     y="673.77179"
+     id="text288"><tspan
+       sodipodi:role="line"
+       x="398.5217"
+       y="673.77179"
+       id="tspan286"><tspan
+         dx="0"
+         dy="0"
+         style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;font-family:Calibri;fill:#000000"
+         id="tspan284">Fit 3.0</tspan></tspan></text>
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;line-height:125%;font-family:Calibri;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     x="377.72275"
+     y="688.17102"
+     id="text294"><tspan
+       sodipodi:role="line"
+       x="377.72275"
+       y="688.17102"
+       id="tspan292"><tspan
+         dx="0"
+         dy="0"
+         style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;font-family:Calibri;fill:#000000"
+         id="tspan290">2x4 pins</tspan></tspan></text>
+  <path
+     style="fill:#ffffff;fill-opacity:1;fill-rule:evenodd;stroke:none"
+     d="m 450.34633,646.97612 v 45.43764 h 75.67607 v -45.43764 z"
+     id="path296"
+     inkscape:connector-curvature="0" />
+  <path
+     style="fill:none;stroke:#5b9bd5;stroke-width:1.31993139px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:8;stroke-dasharray:none;stroke-opacity:1"
+     d="m 450.34633,646.97612 h 75.67607 v 45.43764 h -75.67607 z"
+     id="path298"
+     inkscape:connector-curvature="0" />
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;line-height:125%;font-family:Calibri;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     x="468.27679"
+     y="659.3725"
+     id="text304"><tspan
+       sodipodi:role="line"
+       x="468.27679"
+       y="659.3725"
+       id="tspan302"><tspan
+         dx="0"
+         dy="0"
+         style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;font-family:Calibri;fill:#000000"
+         id="tspan300">Motor 4</tspan></tspan></text>
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;line-height:125%;font-family:Calibri;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     x="456.91739"
+     y="673.77179"
+     id="text310"><tspan
+       sodipodi:role="line"
+       x="456.91739"
+       y="673.77179"
+       id="tspan308"><tspan
+         dx="0"
+         dy="0"
+         style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;font-family:Calibri;fill:#000000"
+         id="tspan306">Micro</tspan></tspan></text>
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;line-height:125%;font-family:Calibri;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     x="485.55591"
+     y="673.77179"
+     id="text316"><tspan
+       sodipodi:role="line"
+       x="485.55591"
+       y="673.77179"
+       id="tspan314"><tspan
+         dx="0"
+         dy="0"
+         style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;font-family:Calibri;fill:#000000"
+         id="tspan312">-</tspan></tspan></text>
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;line-height:125%;font-family:Calibri;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     x="489.23572"
+     y="673.77179"
+     id="text322"><tspan
+       sodipodi:role="line"
+       x="489.23572"
+       y="673.77179"
+       id="tspan320"><tspan
+         dx="0"
+         dy="0"
+         style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;font-family:Calibri;fill:#000000"
+         id="tspan318">Fit </tspan></tspan></text>
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;line-height:125%;font-family:Calibri;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     x="504.27493"
+     y="673.77179"
+     id="text328"><tspan
+       sodipodi:role="line"
+       x="504.27493"
+       y="673.77179"
+       id="tspan326"><tspan
+         dx="0"
+         dy="0"
+         style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;font-family:Calibri;fill:#000000"
+         id="tspan324">3.0</tspan></tspan></text>
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;line-height:125%;font-family:Calibri;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     x="468.4368"
+     y="688.17102"
+     id="text334"><tspan
+       sodipodi:role="line"
+       x="468.4368"
+       y="688.17102"
+       id="tspan332"><tspan
+         dx="0"
+         dy="0"
+         style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;font-family:Calibri;fill:#000000"
+         id="tspan330">2x4 pins</tspan></tspan></text>
+  <path
+     style="fill:#ffffff;fill-opacity:1;fill-rule:evenodd;stroke:none"
+     d="m 541.06162,646.97612 v 45.43764 h 75.67607 v -45.43764 z"
+     id="path336"
+     inkscape:connector-curvature="0" />
+  <path
+     style="fill:none;stroke:#5b9bd5;stroke-width:1.31993139px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:8;stroke-dasharray:none;stroke-opacity:1"
+     d="m 541.06162,646.97612 h 75.67607 v 45.43764 h -75.67607 z"
+     id="path338"
+     inkscape:connector-curvature="0" />
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;line-height:125%;font-family:Calibri;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     x="558.99078"
+     y="659.3725"
+     id="text344"><tspan
+       sodipodi:role="line"
+       x="558.99078"
+       y="659.3725"
+       id="tspan342"><tspan
+         dx="0"
+         dy="0"
+         style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;font-family:Calibri;fill:#000000"
+         id="tspan340">Motor 5</tspan></tspan></text>
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;line-height:125%;font-family:Calibri;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     x="552.27118"
+     y="673.77179"
+     id="text350"><tspan
+       sodipodi:role="line"
+       x="552.27118"
+       y="673.77179"
+       id="tspan348"><tspan
+         dx="0"
+         dy="0"
+         style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;font-family:Calibri;fill:#000000"
+         id="tspan346">Pin Header</tspan></tspan></text>
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;line-height:125%;font-family:Calibri;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     x="559.15082"
+     y="688.17102"
+     id="text356"><tspan
+       sodipodi:role="line"
+       x="559.15082"
+       y="688.17102"
+       id="tspan354"><tspan
+         dx="0"
+         dy="0"
+         style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;font-family:Calibri;fill:#000000"
+         id="tspan352">1x8 pins</tspan></tspan></text>
+  <path
+     style="fill:#70ad47;fill-opacity:1;fill-rule:evenodd;stroke:none"
+     d="m 359.63104,539.86168 c 0,-3.47982 2.83985,-6.31967 6.31967,-6.31967 h 63.03673 c 3.51982,0 6.31967,2.83985 6.31967,6.31967 v 25.27869 c 0,3.51982 -2.79985,6.31967 -6.31967,6.31967 h -63.03673 c -3.47982,0 -6.31967,-2.79985 -6.31967,-6.31967 z"
+     id="path358"
+     inkscape:connector-curvature="0" />
+  <path
+     style="fill:none;stroke:#507e32;stroke-width:1.31993139px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:8;stroke-dasharray:none;stroke-opacity:1"
+     d="m 359.63104,539.86168 c 0,-3.47982 2.83985,-6.31967 6.31967,-6.31967 h 63.03673 c 3.51982,0 6.31967,2.83985 6.31967,6.31967 v 25.27869 c 0,3.51982 -2.79985,6.31967 -6.31967,6.31967 h -63.03673 c -3.47982,0 -6.31967,-2.79985 -6.31967,-6.31967 z"
+     id="path360"
+     inkscape:connector-curvature="0" />
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-size:14.75px;line-height:125%;font-family:Calibri;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     x="386.59561"
+     y="548.75995"
+     id="text366"><tspan
+       sodipodi:role="line"
+       x="386.59561"
+       y="548.75995"
+       id="tspan364"><tspan
+         dx="0"
+         dy="0"
+         style="font-style:normal;font-variant:normal;font-weight:400;font-size:14.75px;font-family:Calibri;fill:#ffffff"
+         id="tspan362">MD</tspan></tspan></text>
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-size:14.75px;line-height:125%;font-family:Calibri;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     x="369.79648"
+     y="566.35907"
+     id="text372"><tspan
+       sodipodi:role="line"
+       x="369.79648"
+       y="566.35907"
+       id="tspan370"><tspan
+         dx="0"
+         dy="0"
+         style="font-style:normal;font-variant:normal;font-weight:400;font-size:14.75px;font-family:Calibri;fill:#ffffff"
+         id="tspan368">DRV8312</tspan></tspan></text>
+  <path
+     style="fill:#70ad47;fill-opacity:1;fill-rule:evenodd;stroke:none"
+     d="m 450.34633,539.86168 c 0,-3.47982 2.83985,-6.31967 6.31967,-6.31967 h 63.03673 c 3.51982,0 6.31967,2.83985 6.31967,6.31967 v 25.27869 c 0,3.51982 -2.79985,6.31967 -6.31967,6.31967 H 456.666 c -3.47982,0 -6.31967,-2.79985 -6.31967,-6.31967 z"
+     id="path374"
+     inkscape:connector-curvature="0" />
+  <path
+     style="fill:none;stroke:#507e32;stroke-width:1.31993139px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:8;stroke-dasharray:none;stroke-opacity:1"
+     d="m 450.34633,539.86168 c 0,-3.47982 2.83985,-6.31967 6.31967,-6.31967 h 63.03673 c 3.51982,0 6.31967,2.83985 6.31967,6.31967 v 25.27869 c 0,3.51982 -2.79985,6.31967 -6.31967,6.31967 H 456.666 c -3.47982,0 -6.31967,-2.79985 -6.31967,-6.31967 z"
+     id="path376"
+     inkscape:connector-curvature="0" />
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-size:14.75px;line-height:125%;font-family:Calibri;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     x="477.30966"
+     y="548.75989"
+     id="text382"><tspan
+       sodipodi:role="line"
+       x="477.30966"
+       y="548.75989"
+       id="tspan380"><tspan
+         dx="0"
+         dy="0"
+         style="font-style:normal;font-variant:normal;font-weight:400;font-size:14.75px;font-family:Calibri;fill:#ffffff"
+         id="tspan378">MD</tspan></tspan></text>
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-size:14.75px;line-height:125%;font-family:Calibri;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     x="460.51053"
+     y="566.35901"
+     id="text388"><tspan
+       sodipodi:role="line"
+       x="460.51053"
+       y="566.35901"
+       id="tspan386"><tspan
+         dx="0"
+         dy="0"
+         style="font-style:normal;font-variant:normal;font-weight:400;font-size:14.75px;font-family:Calibri;fill:#ffffff"
+         id="tspan384">DRV8312</tspan></tspan></text>
+  <path
+     style="fill:#70ad47;fill-opacity:1;fill-rule:evenodd;stroke:none"
+     d="m 541.06162,539.86168 c 0,-3.47982 2.83985,-6.31967 6.31967,-6.31967 h 63.03673 c 3.51981,0 6.31967,2.83985 6.31967,6.31967 v 25.27869 c 0,3.51982 -2.79986,6.31967 -6.31967,6.31967 h -63.03673 c -3.47982,0 -6.31967,-2.79985 -6.31967,-6.31967 z"
+     id="path390"
+     inkscape:connector-curvature="0" />
+  <path
+     style="fill:none;stroke:#507e32;stroke-width:1.31993139px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:8;stroke-dasharray:none;stroke-opacity:1"
+     d="m 541.06162,539.86168 c 0,-3.47982 2.83985,-6.31967 6.31967,-6.31967 h 63.03673 c 3.51981,0 6.31967,2.83985 6.31967,6.31967 v 25.27869 c 0,3.51982 -2.79986,6.31967 -6.31967,6.31967 h -63.03673 c -3.47982,0 -6.31967,-2.79985 -6.31967,-6.31967 z"
+     id="path392"
+     inkscape:connector-curvature="0" />
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-size:14.75px;line-height:125%;font-family:Calibri;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     x="568.02368"
+     y="548.75989"
+     id="text398"><tspan
+       sodipodi:role="line"
+       x="568.02368"
+       y="548.75989"
+       id="tspan396"><tspan
+         dx="0"
+         dy="0"
+         style="font-style:normal;font-variant:normal;font-weight:400;font-size:14.75px;font-family:Calibri;fill:#ffffff"
+         id="tspan394">MD</tspan></tspan></text>
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-size:14.75px;line-height:125%;font-family:Calibri;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     x="551.22455"
+     y="566.35901"
+     id="text404"><tspan
+       sodipodi:role="line"
+       x="551.22455"
+       y="566.35901"
+       id="tspan402"><tspan
+         dx="0"
+         dy="0"
+         style="font-style:normal;font-variant:normal;font-weight:400;font-size:14.75px;font-family:Calibri;fill:#ffffff"
+         id="tspan400">DRV8312</tspan></tspan></text>
+  <path
+     style="fill:#548235;fill-opacity:1;fill-rule:nonzero;stroke:#548235;stroke-width:0.03999792px;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+     d="m 216.79846,571.46004 v 70.27635 h -1.31993 v -70.27635 z m -0.67996,70.27635 3.99979,-2.67986 -3.99979,7.99958 -3.9998,-7.99958 z"
+     id="path406"
+     inkscape:connector-curvature="0" />
+  <path
+     style="fill:#548235;fill-opacity:1;fill-rule:nonzero;stroke:#548235;stroke-width:0.03999792px;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+     d="m 307.51375,571.46004 v 70.27635 h -1.31993 v -70.27635 z m -0.67997,70.27635 3.9998,-2.67986 -3.9998,7.99958 -3.99979,-7.99958 z"
+     id="path408"
+     inkscape:connector-curvature="0" />
+  <path
+     style="fill:#548235;fill-opacity:1;fill-rule:nonzero;stroke:#548235;stroke-width:0.03999792px;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+     d="m 398.06905,571.46004 v 70.27635 h -1.31994 v -70.27635 z m -0.67997,70.27635 3.99979,-2.67986 -3.99979,7.99958 -3.99979,-7.99958 z"
+     id="path410"
+     inkscape:connector-curvature="0" />
+  <path
+     style="fill:#548235;fill-opacity:1;fill-rule:nonzero;stroke:#548235;stroke-width:0.03999792px;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+     d="m 488.78433,571.46004 v 70.27635 h -1.31993 v -70.27635 z m -0.67996,70.27635 3.99979,-2.67986 -3.99979,7.99958 -3.99979,-7.99958 z"
+     id="path412"
+     inkscape:connector-curvature="0" />
+  <path
+     style="fill:#548235;fill-opacity:1;fill-rule:nonzero;stroke:#548235;stroke-width:0.03999792px;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+     d="m 579.49962,571.46004 v 70.27635 h -1.31993 v -70.27635 z m -0.67996,70.27635 3.99979,-2.67986 -3.99979,7.99958 -3.99979,-7.99958 z"
+     id="path414"
+     inkscape:connector-curvature="0" />
+  <path
+     style="fill:#70ad47;fill-opacity:1;fill-rule:evenodd;stroke:none"
+     d="m 631.77691,539.86168 c 0,-3.47982 2.83985,-6.31967 6.31967,-6.31967 h 55.35712 c 3.51982,0 6.31968,2.83985 6.31968,6.31967 v 25.27869 c 0,3.51982 -2.79986,6.31967 -6.31968,6.31967 h -55.35712 c -3.47982,0 -6.31967,-2.79985 -6.31967,-6.31967 z"
+     id="path416"
+     inkscape:connector-curvature="0" />
+  <path
+     style="fill:none;stroke:#507e32;stroke-width:1.31993139px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:8;stroke-dasharray:none;stroke-opacity:1"
+     clip-path="url(#clipEmfPath1)"
+     d="m 632.52715,540.61192 c 0,-3.47982 2.83985,-6.31967 6.31967,-6.31967 h 55.35712 c 3.51982,0 6.31968,2.83985 6.31968,6.31967 v 25.27869 c 0,3.51982 -2.79986,6.31967 -6.31968,6.31967 h -55.35712 c -3.47982,0 -6.31967,-2.79985 -6.31967,-6.31967 z"
+     id="path418"
+     inkscape:connector-curvature="0"
+     transform="translate(-0.75023713,-0.75023713)" />
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-size:14.75px;line-height:125%;font-family:Calibri;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     x="649.42828"
+     y="549.55988"
+     id="text424"><tspan
+       sodipodi:role="line"
+       x="649.42828"
+       y="549.55988"
+       id="tspan422"><tspan
+         dx="0"
+         dy="0"
+         style="font-style:normal;font-variant:normal;font-weight:400;font-size:14.75px;font-family:Calibri;fill:#ffffff"
+         id="tspan420">ADC2</tspan></tspan></text>
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-size:13.25px;line-height:125%;font-family:Calibri;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     x="636.30896"
+     y="565.87903"
+     id="text430"><tspan
+       sodipodi:role="line"
+       x="636.30896"
+       y="565.87903"
+       id="tspan428"><tspan
+         dx="0"
+         dy="0"
+         style="font-style:normal;font-variant:normal;font-weight:400;font-size:13.25px;font-family:Calibri;fill:#ffffff"
+         id="tspan426">ADS1015</tspan></tspan></text>
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-size:8.9375px;line-height:125%;font-family:Calibri;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     x="685.10638"
+     y="561.87921"
+     id="text436"><tspan
+       sodipodi:role="line"
+       x="685.10638"
+       y="561.87921"
+       id="tspan434"><tspan
+         dx="0"
+         dy="0"
+         style="font-style:normal;font-variant:normal;font-weight:400;font-size:8.9375px;font-family:Calibri;fill:#ffffff"
+         id="tspan432">[1</tspan></tspan></text>
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-size:9.75px;line-height:125%;font-family:Calibri;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     x="692.30603"
+     y="561.39923"
+     id="text442"><tspan
+       sodipodi:role="line"
+       x="692.30603"
+       y="561.39923"
+       id="tspan440"><tspan
+         dx="0"
+         dy="0"
+         style="font-style:normal;font-variant:normal;font-weight:400;font-size:9.75px;font-family:Calibri;fill:#ffffff"
+         id="tspan438">]</tspan></tspan></text>
+  <path
+     style="fill:#70ad47;fill-opacity:1;fill-rule:nonzero;stroke:#70ad47;stroke-width:0.03999792px;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+     d="m 586.49926,606.17824 h 80.07584 v -29.35848 h -1.35993 v 28.67851 l 0.67996,-0.67996 h -79.39587 z m 79.39587,-29.35848 3.9998,2.63986 -3.9998,-7.99958 -3.99979,7.99958 z"
+     id="path444"
+     inkscape:connector-curvature="0" />
+  <path
+     style="fill:none;stroke:#70ad47;stroke-width:1.31993139px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:8;stroke-dasharray:none;stroke-opacity:1"
+     d="m 571.30005,605.45827 c 0,-2.03989 3.43982,-3.7598 7.5996,-3.7598 4.19979,0 7.59961,1.71991 7.59961,3.7598 0,2.0799 -3.39982,3.75981 -7.59961,3.75981 -4.15978,0 -7.5996,-1.67991 -7.5996,-3.75981"
+     id="path446"
+     inkscape:connector-curvature="0" />
+  <path
+     style="fill:none;stroke:#70ad47;stroke-width:1.31993139px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:8;stroke-dasharray:none;stroke-opacity:1"
+     d="m 208.43889,582.73945 c 0,-2.03989 3.43983,-3.7598 7.59961,-3.7598 4.19978,0 7.59961,1.71991 7.59961,3.7598 0,2.0799 -3.39983,3.75981 -7.59961,3.75981 -4.15978,0 -7.59961,-1.67991 -7.59961,-3.75981"
+     id="path448"
+     inkscape:connector-curvature="0" />
+  <path
+     style="fill:none;stroke:#70ad47;stroke-width:1.31993139px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:8;stroke-dasharray:none;stroke-opacity:1"
+     d="m 299.15418,597.85867 c 0,-2.11989 3.43982,-3.8398 7.59961,-3.8398 4.19978,0 7.5996,1.71991 7.5996,3.8398 0,2.11989 -3.39982,3.8398 -7.5996,3.8398 -4.15979,0 -7.59961,-1.71991 -7.59961,-3.8398"
+     id="path450"
+     inkscape:connector-curvature="0" />
+  <path
+     style="fill:none;stroke:#70ad47;stroke-width:1.31993139px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:8;stroke-dasharray:none;stroke-opacity:1"
+     d="m 389.86947,612.97788 c 0,-2.03989 3.43982,-3.7598 7.59961,-3.7598 4.19978,0 7.5996,1.71991 7.5996,3.7598 0,2.0799 -3.39982,3.75981 -7.5996,3.75981 -4.15979,0 -7.59961,-1.67991 -7.59961,-3.75981"
+     id="path452"
+     inkscape:connector-curvature="0" />
+  <path
+     style="fill:none;stroke:#70ad47;stroke-width:1.31993139px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:8;stroke-dasharray:none;stroke-opacity:1"
+     d="m 480.58476,628.0971 c 0,-2.11989 3.43982,-3.8398 7.5996,-3.8398 4.19979,0 7.59961,1.71991 7.59961,3.8398 0,2.11989 -3.39982,3.8398 -7.59961,3.8398 -4.15978,0 -7.5996,-1.71991 -7.5996,-3.8398"
+     id="path454"
+     inkscape:connector-curvature="0" />
+  <path
+     style="fill:#70ad47;fill-opacity:1;fill-rule:evenodd;stroke:none"
+     d="m 95.164781,539.86168 c 0,-3.47982 2.839853,-6.31967 6.319669,-6.31967 h 55.35712 c 3.51982,0 6.31968,2.83985 6.31968,6.31967 v 25.27869 c 0,3.51982 -2.79986,6.31967 -6.31968,6.31967 h -55.35712 c -3.479816,0 -6.319669,-2.79985 -6.319669,-6.31967 z"
+     id="path456"
+     inkscape:connector-curvature="0" />
+  <path
+     style="fill:none;stroke:#507e32;stroke-width:1.31993139px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:8;stroke-dasharray:none;stroke-opacity:1"
+     d="m 95.164781,539.86168 c 0,-3.47982 2.839853,-6.31967 6.319669,-6.31967 h 55.35712 c 3.51982,0 6.31968,2.83985 6.31968,6.31967 v 25.27869 c 0,3.51982 -2.79986,6.31967 -6.31968,6.31967 h -55.35712 c -3.479816,0 -6.319669,-2.79985 -6.319669,-6.31967 z"
+     id="path458"
+     inkscape:connector-curvature="0" />
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-size:14.75px;line-height:125%;font-family:Calibri;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     x="112.70361"
+     y="548.75989"
+     id="text464"><tspan
+       sodipodi:role="line"
+       x="112.70361"
+       y="548.75989"
+       id="tspan462"><tspan
+         dx="0"
+         dy="0"
+         style="font-style:normal;font-variant:normal;font-weight:400;font-size:14.75px;font-family:Calibri;fill:#ffffff"
+         id="tspan460">ADC1</tspan></tspan></text>
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-size:14.75px;line-height:125%;font-family:Calibri;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     x="103.4241"
+     y="566.35901"
+     id="text470"><tspan
+       sodipodi:role="line"
+       x="103.4241"
+       y="566.35901"
+       id="tspan468"><tspan
+         dx="0"
+         dy="0"
+         style="font-style:normal;font-variant:normal;font-weight:400;font-size:14.75px;font-family:Calibri;fill:#ffffff"
+         id="tspan466">LTC2320</tspan></tspan></text>
+  <path
+     style="fill:#70ad47;fill-opacity:1;fill-rule:nonzero;stroke:#70ad47;stroke-width:0.03999792px;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+     d="m 208.47889,583.49941 h -80.03584 v -6.67965 h 1.31993 v 5.99969 l -0.67996,-0.67997 h 79.39587 z m -79.39587,-6.67965 -3.9998,2.63986 3.9998,-7.99958 3.99979,7.99958 z"
+     id="path472"
+     inkscape:connector-curvature="0" />
+  <path
+     style="fill:#70ad47;fill-opacity:1;fill-rule:nonzero;stroke:#70ad47;stroke-width:0.03999792px;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+     d="M 299.19418,598.61863 H 128.44305 v -21.79887 h 1.31993 v 21.1189 l -0.67996,-0.67996 h 170.11116 z m -170.11116,-21.79887 -3.9998,2.63986 3.9998,-7.99958 3.99979,7.99958 z"
+     id="path474"
+     inkscape:connector-curvature="0" />
+  <path
+     style="fill:#70ad47;fill-opacity:1;fill-rule:nonzero;stroke:#70ad47;stroke-width:0.03999792px;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+     d="M 389.90947,613.73784 H 128.44305 v -36.91808 h 1.31993 v 36.23812 l -0.67996,-0.67997 h 260.82645 z m -260.82645,-36.91808 -3.9998,2.63986 3.9998,-7.99958 3.99979,7.99958 z"
+     id="path476"
+     inkscape:connector-curvature="0" />
+  <path
+     style="fill:#70ad47;fill-opacity:1;fill-rule:nonzero;stroke:#70ad47;stroke-width:0.03999792px;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+     d="M 480.62476,628.85706 H 128.44305 v -52.0373 h 1.31993 v 51.35733 l -0.67996,-0.67996 h 351.54174 z m -351.54174,-52.0373 -3.9998,2.63986 3.9998,-7.99958 3.99979,7.99958 z"
+     id="path478"
+     inkscape:connector-curvature="0" />
+  <path
+     style="fill:#70ad47;fill-opacity:1;fill-rule:evenodd;stroke:none"
+     d="m 4.4494928,539.86168 c 0,-3.47982 2.8398525,-6.31967 6.3196722,-6.31967 h 62.876734 c 3.519817,0 6.319672,2.83985 6.319672,6.31967 v 25.27869 c 0,3.51982 -2.799855,6.31967 -6.319672,6.31967 H 10.769165 c -3.4798197,0 -6.3196722,-2.79985 -6.3196722,-6.31967 z"
+     id="path480"
+     inkscape:connector-curvature="0" />
+  <path
+     style="fill:none;stroke:#507e32;stroke-width:1.31993139px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:8;stroke-dasharray:none;stroke-opacity:1"
+     clip-path="url(#clipEmfPath1)"
+     d="m 5.1997299,540.61192 c 0,-3.47982 2.8398525,-6.31967 6.3196721,-6.31967 h 62.876734 c 3.519817,0 6.319672,2.83985 6.319672,6.31967 v 25.27869 c 0,3.51982 -2.799855,6.31967 -6.319672,6.31967 H 11.519402 c -3.4798196,0 -6.3196721,-2.79985 -6.3196721,-6.31967 z"
+     id="path482"
+     inkscape:connector-curvature="0"
+     transform="translate(-0.75023713,-0.75023713)" />
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-size:14.75px;line-height:125%;font-family:Calibri;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     x="26.659256"
+     y="548.75989"
+     id="text488"><tspan
+       sodipodi:role="line"
+       x="26.659256"
+       y="548.75989"
+       id="tspan486"><tspan
+         dx="0"
+         dy="0"
+         style="font-style:normal;font-variant:normal;font-weight:400;font-size:14.75px;font-family:Calibri;fill:#ffffff"
+         id="tspan484">Level </tspan></tspan></text>
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-size:14.75px;line-height:125%;font-family:Calibri;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     x="11.62004"
+     y="566.35901"
+     id="text494"><tspan
+       sodipodi:role="line"
+       x="11.62004"
+       y="566.35901"
+       id="tspan492"><tspan
+         dx="0"
+         dy="0"
+         style="font-style:normal;font-variant:normal;font-weight:400;font-size:14.75px;font-family:Calibri;fill:#ffffff"
+         id="tspan490">Translator</tspan></tspan></text>
+  <path
+     style="fill:#70ad47;fill-opacity:1;fill-rule:nonzero;stroke:#70ad47;stroke-width:0.03999792px;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+     clip-path="url(#clipEmfPath1)"
+     d="m 216.18877,693.164 v 23.99875 l 0.63997,-0.63997 H 42.957769 l 0.679964,0.63997 V 577.57 H 42.317802 V 717.84272 H 217.5087 V 693.164 Z M 42.957769,577.57 l 3.999792,2.63986 -3.999792,-7.99958 -3.999792,7.99958 z"
+     id="path496"
+     inkscape:connector-curvature="0"
+     transform="translate(-0.75023713,-0.75023713)" />
+  <path
+     style="fill:#70ad47;fill-opacity:1;fill-rule:nonzero;stroke:#70ad47;stroke-width:0.03999792px;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+     clip-path="url(#clipEmfPath1)"
+     d="m 306.90406,693.164 v 23.99875 l 0.63997,-0.63997 H 42.957769 l 0.679964,0.63997 V 577.57 H 42.317802 V 717.84272 H 308.22399 V 693.164 Z M 42.957769,577.57 l 3.999792,2.63986 -3.999792,-7.99958 -3.999792,7.99958 z"
+     id="path498"
+     inkscape:connector-curvature="0"
+     transform="translate(-0.75023713,-0.75023713)" />
+  <path
+     style="fill:#70ad47;fill-opacity:1;fill-rule:nonzero;stroke:#70ad47;stroke-width:0.03999792px;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+     clip-path="url(#clipEmfPath1)"
+     d="m 397.61935,693.164 v 23.99875 l 0.63996,-0.63997 H 42.957769 l 0.679964,0.63997 V 577.57 H 42.317802 V 717.84272 H 398.93928 V 693.164 Z M 42.957769,577.57 l 3.999792,2.63986 -3.999792,-7.99958 -3.999792,7.99958 z"
+     id="path500"
+     inkscape:connector-curvature="0"
+     transform="translate(-0.75023713,-0.75023713)" />
+  <path
+     style="fill:#70ad47;fill-opacity:1;fill-rule:nonzero;stroke:#70ad47;stroke-width:0.03999792px;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+     clip-path="url(#clipEmfPath1)"
+     d="m 488.33464,693.164 v 23.99875 l 0.63996,-0.63997 H 42.957769 l 0.679964,0.63997 V 577.57 H 42.317802 V 717.84272 H 489.65457 V 693.164 Z M 42.957769,577.57 l 3.999792,2.63986 -3.999792,-7.99958 -3.999792,7.99958 z"
+     id="path502"
+     inkscape:connector-curvature="0"
+     transform="translate(-0.75023713,-0.75023713)" />
+  <path
+     style="fill:#70ad47;fill-opacity:1;fill-rule:nonzero;stroke:#70ad47;stroke-width:0.03999792px;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+     clip-path="url(#clipEmfPath1)"
+     d="m 579.04992,693.164 v 23.99875 l 0.63997,-0.63997 H 42.957769 l 0.679964,0.63997 V 577.57 H 42.317802 V 717.84272 H 580.36986 V 693.164 Z M 42.957769,577.57 l 3.999792,2.63986 -3.999792,-7.99958 -3.999792,7.99958 z"
+     id="path504"
+     inkscape:connector-curvature="0"
+     transform="translate(-0.75023713,-0.75023713)" />
+  <path
+     style="fill:#70ad47;fill-opacity:1;fill-rule:nonzero;stroke:#70ad47;stroke-width:0.03999792px;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+     d="m 42.887496,533.58201 v -32.43832 h -1.319931 v 32.43832 z m -0.679964,-32.43832 3.999792,2.63986 -3.999792,-7.99958 -3.999792,7.99958 z"
+     id="path506"
+     inkscape:connector-curvature="0" />
+  <path
+     style="fill:#70ad47;fill-opacity:1;fill-rule:nonzero;stroke:#70ad47;stroke-width:0.03999792px;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+     d="m 666.5351,533.58201 v -32.43832 h -1.31993 v 32.43832 z m -0.67996,-32.43832 3.99979,2.63986 -3.99979,-7.99958 -3.9998,7.99958 z"
+     id="path508"
+     inkscape:connector-curvature="0" />
+  <path
+     style="fill:#70ad47;fill-opacity:1;fill-rule:nonzero;stroke:#70ad47;stroke-width:0.03999792px;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+     d="m 579.49962,528.26228 v -27.11859 h -1.31993 v 27.11859 z m -0.67996,0 -3.99979,-2.67986 3.99979,7.99959 3.99979,-7.99959 z m 0,-27.11859 3.99979,2.63986 -3.99979,-7.99958 -3.99979,7.99958 z"
+     id="path510"
+     inkscape:connector-curvature="0" />
+  <path
+     style="fill:#70ad47;fill-opacity:1;fill-rule:nonzero;stroke:#70ad47;stroke-width:0.03999792px;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+     d="m 488.78433,528.26228 v -27.11859 h -1.31993 v 27.11859 z m -0.67996,0 -3.99979,-2.67986 3.99979,7.99959 3.99979,-7.99959 z m 0,-27.11859 3.99979,2.63986 -3.99979,-7.99958 -3.99979,7.99958 z"
+     id="path512"
+     inkscape:connector-curvature="0" />
+  <path
+     style="fill:#70ad47;fill-opacity:1;fill-rule:nonzero;stroke:#70ad47;stroke-width:0.03999792px;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+     d="m 398.06905,528.26228 v -27.11859 h -1.31994 v 27.11859 z m -0.67997,0 -3.99979,-2.67986 3.99979,7.99959 3.99979,-7.99959 z m 0,-27.11859 3.99979,2.63986 -3.99979,-7.99958 -3.99979,7.99958 z"
+     id="path514"
+     inkscape:connector-curvature="0" />
+  <path
+     style="fill:#70ad47;fill-opacity:1;fill-rule:nonzero;stroke:#70ad47;stroke-width:0.03999792px;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+     d="m 307.51375,528.26228 v -27.11859 h -1.31993 v 27.11859 z m -0.67997,0 -3.99979,-2.67986 3.99979,7.99959 3.9998,-7.99959 z m 0,-27.11859 3.9998,2.63986 -3.9998,-7.99958 -3.99979,7.99958 z"
+     id="path516"
+     inkscape:connector-curvature="0" />
+  <path
+     style="fill:#70ad47;fill-opacity:1;fill-rule:nonzero;stroke:#70ad47;stroke-width:0.03999792px;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+     d="m 216.79846,528.26228 v -27.11859 h -1.31993 v 27.11859 z m -0.67996,0 -3.9998,-2.67986 3.9998,7.99959 3.99979,-7.99959 z m 0,-27.11859 3.99979,2.63986 -3.99979,-7.99958 -3.9998,7.99958 z"
+     id="path518"
+     inkscape:connector-curvature="0" />
+  <path
+     style="fill:#70ad47;fill-opacity:1;fill-rule:nonzero;stroke:#70ad47;stroke-width:0.03999792px;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+     d="m 129.76298,528.26228 v -27.11859 h -1.31993 v 27.11859 z m -0.67996,0 -3.9998,-2.67986 3.9998,7.99959 3.99979,-7.99959 z m 0,-27.11859 3.99979,2.63986 -3.99979,-7.99958 -3.9998,7.99958 z"
+     id="path520"
+     inkscape:connector-curvature="0" />
+  <path
+     style="fill:#70ad47;fill-opacity:1;fill-rule:evenodd;stroke:none"
+     d="m 4.4494928,350.91149 c 0,-3.47981 2.8398525,-6.31967 6.3196722,-6.31967 h 62.876734 c 3.499818,0 6.319672,2.83986 6.319672,6.31967 v 25.27869 c 0,3.49982 -2.819854,6.31967 -6.319672,6.31967 H 10.769165 c -3.4798197,0 -6.3196722,-2.81985 -6.3196722,-6.31967 z"
+     id="path522"
+     inkscape:connector-curvature="0" />
+  <path
+     style="fill:none;stroke:#507e32;stroke-width:1.33993042px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:8;stroke-dasharray:none;stroke-opacity:1"
+     clip-path="url(#clipEmfPath1)"
+     d="m 5.1997299,351.66173 c 0,-3.47981 2.8398525,-6.31967 6.3196721,-6.31967 h 62.876734 c 3.499818,0 6.319672,2.83986 6.319672,6.31967 v 25.27869 c 0,3.49982 -2.819854,6.31967 -6.319672,6.31967 H 11.519402 c -3.4798196,0 -6.3196721,-2.81985 -6.3196721,-6.31967 z"
+     id="path524"
+     inkscape:connector-curvature="0"
+     transform="translate(-0.75023713,-0.75023713)" />
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;line-height:125%;font-family:Calibri;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     x="31.775686"
+     y="360.41232"
+     id="text530"><tspan
+       sodipodi:role="line"
+       x="31.775686"
+       y="360.41232"
+       id="tspan528"><tspan
+         dx="0"
+         dy="0"
+         style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;font-family:Calibri;fill:#ffffff"
+         id="tspan526">IMU</tspan></tspan></text>
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;line-height:125%;font-family:Calibri;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     x="10.336798"
+     y="374.81158"
+     id="text536"><tspan
+       sodipodi:role="line"
+       x="10.336798"
+       y="374.81158"
+       id="tspan534"><tspan
+         dx="0"
+         dy="0"
+         style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;font-family:Calibri;fill:#ffffff"
+         id="tspan532">ICM</tspan></tspan></text>
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;line-height:125%;font-family:Calibri;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     x="30.015778"
+     y="374.81158"
+     id="text542"><tspan
+       sodipodi:role="line"
+       x="30.015778"
+       y="374.81158"
+       id="tspan540"><tspan
+         dx="0"
+         dy="0"
+         style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;font-family:Calibri;fill:#ffffff"
+         id="tspan538">-</tspan></tspan></text>
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;line-height:125%;font-family:Calibri;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     x="33.695587"
+     y="374.81158"
+     id="text548"><tspan
+       sodipodi:role="line"
+       x="33.695587"
+       y="374.81158"
+       id="tspan546"><tspan
+         dx="0"
+         dy="0"
+         style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;font-family:Calibri;fill:#ffffff"
+         id="tspan544">42688</tspan></tspan></text>
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;line-height:125%;font-family:Calibri;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     x="64.094009"
+     y="374.81158"
+     id="text554"><tspan
+       sodipodi:role="line"
+       x="64.094009"
+       y="374.81158"
+       id="tspan552"><tspan
+         dx="0"
+         dy="0"
+         style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;font-family:Calibri;fill:#ffffff"
+         id="tspan550">-</tspan></tspan></text>
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;line-height:125%;font-family:Calibri;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     x="67.773819"
+     y="374.81158"
+     id="text560"><tspan
+       sodipodi:role="line"
+       x="67.773819"
+       y="374.81158"
+       id="tspan558"><tspan
+         dx="0"
+         dy="0"
+         style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;font-family:Calibri;fill:#ffffff"
+         id="tspan556">P</tspan></tspan></text>
+  <path
+     style="fill:#ffffff;fill-opacity:1;fill-rule:evenodd;stroke:none"
+     d="m 95.164781,350.91149 c 0,-3.47981 2.839853,-6.31967 6.319669,-6.31967 h 62.87673 c 3.49982,0 6.31968,2.83986 6.31968,6.31967 v 25.27869 c 0,3.49982 -2.81986,6.31967 -6.31968,6.31967 h -62.87673 c -3.479816,0 -6.319669,-2.81985 -6.319669,-6.31967 z"
+     id="path562"
+     inkscape:connector-curvature="0" />
+  <path
+     style="fill:#70ad47;fill-opacity:1;fill-rule:nonzero;stroke:#70ad47;stroke-width:0.01999896px;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+     d="m 94.504815,376.19018 v -3.99979 h 1.339931 v 3.99979 z m 0,-5.31972 v -3.99979 h 1.339931 v 3.99979 z m 0,-5.33972 v -3.9998 h 1.339931 v 3.9998 z m 0,-5.33973 v -3.99979 h 1.339931 v 3.99979 z m 0,-5.31972 v -3.9598 -0.08 l 1.339931,0.06 v 0.06 -0.04 3.9598 z m 0.19999,-5.51971 0.359981,-1.15994 0.639967,-1.17994 0.839957,-1.03995 0.37998,-0.29998 0.859955,1.01994 -0.339982,0.27999 0.09999,-0.1 -0.77996,0.93996 0.08,-0.1 -0.57997,1.05995 0.04,-0.12 -0.339982,1.09995 z m 3.419822,-4.51977 0.639967,-0.33998 1.299926,-0.41998 0.71997,-0.1 0.69996,-0.04 h 0.81996 v 1.33993 h -0.81996 0.04 l -0.63997,0.02 h 0.06 l -0.61997,0.1 0.1,-0.02 -1.19994,0.35998 0.119993,-0.04 -0.579969,0.31998 z m 5.499713,-0.89995 h 3.99979 v 1.33993 h -3.99979 z m 5.33972,0 h 3.99979 v 1.33993 h -3.99979 z m 5.33972,0 h 3.9998 v 1.33993 h -3.9998 z m 5.31973,0 h 3.99979 v 1.33993 h -3.99979 z m 5.33972,0 h 3.99979 v 1.33993 h -3.99979 z m 5.33972,0 h 3.9998 v 1.33993 h -3.9998 z m 5.31973,0 h 3.99979 v 1.33993 h -3.99979 z m 5.33972,0 h 3.99979 v 1.33993 h -3.99979 z m 5.33972,0 h 3.99979 v 1.33993 h -3.99979 z m 5.31973,0 h 3.99979 v 1.33993 h -3.99979 z m 5.33972,0 h 3.99979 v 1.33993 h -3.99979 z m 5.33972,0 h 2.07989 l 0.69997,0.04 0.71996,0.1 0.65997,0.21999 -0.39998,1.25993 -0.61997,-0.17999 0.1,0.02 -0.61996,-0.1 h 0.06 l -0.63996,-0.02 h 0.02 -2.05989 z m 5.49972,0.91995 0.47997,0.27999 1.03995,0.83995 0.83995,1.03995 0.55997,1.01994 -1.17993,0.63997 -0.51998,-0.95995 0.08,0.1 -0.77996,-0.93996 0.1,0.1 -0.93995,-0.77996 0.12,0.08 -0.43998,-0.23999 z m 3.37982,4.55976 0.02,0.08 0.11999,0.71996 0.04,0.69996 v 2.67987 h -1.33993 v -2.67987 0.04 l -0.02,-0.65996 v 0.08 l -0.1,-0.61996 0.02,0.1 -0.02,-0.04 z m 0.17999,5.51972 v 3.99979 h -1.33993 v -3.99979 z m 0,5.33972 v 3.99979 h -1.33993 v -3.99979 z m 0,5.31972 v 3.99979 h -1.33993 v -3.99979 z m 0,5.33973 v 3.99979 h -1.33993 v -3.99979 z m 0,5.35972 -0.04,0.61996 -0.1,0.71997 -0.41998,1.27993 -0.63997,1.19994 -0.23998,0.29998 -1.01995,-0.85995 0.19999,-0.23999 -0.08,0.11999 0.57997,-1.07994 -0.04,0.1 0.35999,-1.17993 -0.02,0.1 0.1,-0.61997 v 0.06 l 0.02,-0.57997 z m -2.43987,5.17973 -0.63997,0.51997 -1.19994,0.63997 -1.27993,0.39998 -0.71996,0.11999 -0.15999,0.02 -0.06,-1.33993 h 0.11999 -0.06 l 0.61996,-0.1 -0.1,0.02 1.17994,-0.35998 -0.1,0.04 1.07995,-0.57997 -0.12,0.08 0.59997,-0.49998 z m -5.35972,1.71991 h -3.9998 v -1.33993 h 3.9998 z m -5.33973,0 h -3.99979 v -1.33993 h 3.99979 z m -5.33972,0 h -3.99979 v -1.33993 h 3.99979 z m -5.31972,0 h -3.9998 v -1.33993 h 3.9998 z m -5.33973,0 h -3.99979 v -1.33993 h 3.99979 z m -5.33972,0 h -3.99979 v -1.33993 h 3.99979 z m -5.31972,0 h -3.99979 v -1.33993 h 3.99979 z m -5.33972,0 h -3.9998 v -1.33993 h 3.9998 z m -5.33973,0 h -3.99979 v -1.33993 h 3.99979 z m -5.31972,0 h -3.99979 v -1.33993 h 3.99979 z m -5.33972,0 h -3.9998 v -1.33993 h 3.9998 z m -5.33973,0 h -3.39982 l -0.61997,-0.04 0.06,-1.31993 0.59997,0.02 h -0.04 3.39982 z m -5.479707,-0.35998 -0.639969,-0.19999 -1.179938,-0.63997 -1.039946,-0.83996 -0.659966,-0.79995 1.039946,-0.85996 0.619968,0.75996 -0.09999,-0.1 0.939951,0.77996 -0.09999,-0.08 1.059944,0.57997 -0.119993,-0.04 0.579973,0.15999 z m -4.259781,-3.73981 -0.08,-0.17999 -0.419978,-1.27993 -0.09999,-0.71997 -0.04,-0.67996 1.339931,-0.06 0.02,0.63997 v -0.06 l 0.1,0.61997 -0.02,-0.1 0.359981,1.17993 -0.04,-0.1 0.06,0.1 z"
+     id="path564"
+     inkscape:connector-curvature="0" />
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;line-height:125%;font-family:Calibri;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     x="108.25376"
+     y="367.61197"
+     id="text570"><tspan
+       sodipodi:role="line"
+       x="108.25376"
+       y="367.61197"
+       id="tspan568"><tspan
+         dx="0"
+         dy="0"
+         style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;font-family:Calibri;fill:#000000"
+         id="tspan566">PSRAM x2</tspan></tspan></text>
+  <path
+     style="fill:#70ad47;fill-opacity:1;fill-rule:nonzero;stroke:#70ad47;stroke-width:0.01999896px;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+     d="m 133.60278,414.98817 v -27.13859 h -1.33993 v 27.13859 z m -0.67996,0 -3.9998,-2.67986 3.9998,7.99958 3.99979,-7.99958 z m 0,-27.13859 3.99979,2.65986 -3.99979,-7.99959 -3.9998,7.99959 z"
+     id="path572"
+     inkscape:connector-curvature="0" />
+  <path
+     style="fill:#70ad47;fill-opacity:1;fill-rule:nonzero;stroke:#70ad47;stroke-width:0.01999896px;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+     d="m 428.30747,414.98817 v -27.13859 h -1.33993 v 27.13859 z m -0.67996,0 -3.99979,-2.67986 3.99979,7.99958 3.99979,-7.99958 z m 0,-27.13859 3.99979,2.65986 -3.99979,-7.99959 -3.99979,7.99959 z"
+     id="path574"
+     inkscape:connector-curvature="0" />
+  <path
+     style="fill:#70ad47;fill-opacity:1;fill-rule:nonzero;stroke:#70ad47;stroke-width:0.03999792px;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+     d="m 655.17569,382.50985 v 32.47832 h -1.31993 v -32.47832 z m -0.67996,32.47832 3.99979,-2.67986 -3.99979,7.99958 -3.9998,-7.99958 z"
+     id="path576"
+     inkscape:connector-curvature="0" />
+  <path
+     style="fill:#70ad47;fill-opacity:1;fill-rule:nonzero;stroke:#70ad47;stroke-width:0.01999896px;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+     d="m 603.73836,336.41225 h -19.57898 v 1.33993 h 19.57898 z m 0,0.65996 -2.67986,3.9998 7.99959,-3.9998 -7.99959,-3.99979 z m -19.57898,0 2.65986,-3.99979 -7.99958,3.99979 7.99958,3.9998 z"
+     id="path578"
+     inkscape:connector-curvature="0" />
+  <path
+     style="fill:#ffffff;fill-opacity:1;fill-rule:evenodd;stroke:none"
+     d="m 4.4494928,140.60242 v 45.27765 H 79.965571 v -45.27765 z"
+     id="path580"
+     inkscape:connector-curvature="0" />
+  <path
+     style="fill:none;stroke:#5b9bd5;stroke-width:1.33993042px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:8;stroke-dasharray:none;stroke-opacity:1"
+     clip-path="url(#clipEmfPath1)"
+     d="M 5.1997299,141.35266 H 80.715808 v 45.27765 H 5.1997299 Z"
+     id="path582"
+     inkscape:connector-curvature="0"
+     transform="translate(-0.75023713,-0.75023713)" />
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;line-height:125%;font-family:Calibri;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     x="23.066111"
+     y="152.88588"
+     id="text588"><tspan
+       sodipodi:role="line"
+       x="23.066111"
+       y="152.88588"
+       id="tspan586"><tspan
+         dx="0"
+         dy="0"
+         style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;font-family:Calibri;fill:#000000"
+         id="tspan584">Kicker 1</tspan></tspan></text>
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;line-height:125%;font-family:Calibri;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     x="10.906743"
+     y="167.28513"
+     id="text594"><tspan
+       sodipodi:role="line"
+       x="10.906743"
+       y="167.28513"
+       id="tspan592"><tspan
+         dx="0"
+         dy="0"
+         style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;font-family:Calibri;fill:#000000"
+         id="tspan590">Micro</tspan></tspan></text>
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;line-height:125%;font-family:Calibri;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     x="39.545254"
+     y="167.28513"
+     id="text600"><tspan
+       sodipodi:role="line"
+       x="39.545254"
+       y="167.28513"
+       id="tspan598"><tspan
+         dx="0"
+         dy="0"
+         style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;font-family:Calibri;fill:#000000"
+         id="tspan596">-</tspan></tspan></text>
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;line-height:125%;font-family:Calibri;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     x="43.225063"
+     y="167.28513"
+     id="text606"><tspan
+       sodipodi:role="line"
+       x="43.225063"
+       y="167.28513"
+       id="tspan604"><tspan
+         dx="0"
+         dy="0"
+         style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;font-family:Calibri;fill:#000000"
+         id="tspan602">Fit 3.0</tspan></tspan></text>
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;line-height:125%;font-family:Calibri;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     x="22.426146"
+     y="181.68439"
+     id="text612"><tspan
+       sodipodi:role="line"
+       x="22.426146"
+       y="181.68439"
+       id="tspan610"><tspan
+         dx="0"
+         dy="0"
+         style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;font-family:Calibri;fill:#000000"
+         id="tspan608">2x2 pins</tspan></tspan></text>
+  <path
+     style="fill:#ffffff;fill-opacity:1;fill-rule:evenodd;stroke:none"
+     d="m 4.4494928,216.1185 v 45.43764 H 79.965571 V 216.1185 Z"
+     id="path614"
+     inkscape:connector-curvature="0" />
+  <path
+     style="fill:none;stroke:#5b9bd5;stroke-width:1.33993042px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:8;stroke-dasharray:none;stroke-opacity:1"
+     clip-path="url(#clipEmfPath1)"
+     d="M 5.1997299,216.86874 H 80.715808 v 45.43764 H 5.1997299 Z"
+     id="path616"
+     inkscape:connector-curvature="0"
+     transform="translate(-0.75023713,-0.75023713)" />
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;line-height:125%;font-family:Calibri;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     x="23.066111"
+     y="228.4809"
+     id="text622"><tspan
+       sodipodi:role="line"
+       x="23.066111"
+       y="228.4809"
+       id="tspan620"><tspan
+         dx="0"
+         dy="0"
+         style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;font-family:Calibri;fill:#000000"
+         id="tspan618">Kicker 2</tspan></tspan></text>
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;line-height:125%;font-family:Calibri;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     x="10.906743"
+     y="242.88016"
+     id="text628"><tspan
+       sodipodi:role="line"
+       x="10.906743"
+       y="242.88016"
+       id="tspan626"><tspan
+         dx="0"
+         dy="0"
+         style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;font-family:Calibri;fill:#000000"
+         id="tspan624">Micro</tspan></tspan></text>
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;line-height:125%;font-family:Calibri;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     x="39.545254"
+     y="242.88016"
+     id="text634"><tspan
+       sodipodi:role="line"
+       x="39.545254"
+       y="242.88016"
+       id="tspan632"><tspan
+         dx="0"
+         dy="0"
+         style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;font-family:Calibri;fill:#000000"
+         id="tspan630">-</tspan></tspan></text>
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;line-height:125%;font-family:Calibri;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     x="43.225063"
+     y="242.88016"
+     id="text640"><tspan
+       sodipodi:role="line"
+       x="43.225063"
+       y="242.88016"
+       id="tspan638"><tspan
+         dx="0"
+         dy="0"
+         style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;font-family:Calibri;fill:#000000"
+         id="tspan636">Fit 3.0</tspan></tspan></text>
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;line-height:125%;font-family:Calibri;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     x="22.426146"
+     y="257.27942"
+     id="text646"><tspan
+       sodipodi:role="line"
+       x="22.426146"
+       y="257.27942"
+       id="tspan644"><tspan
+         dx="0"
+         dy="0"
+         style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;font-family:Calibri;fill:#000000"
+         id="tspan642">2x2 pins</tspan></tspan></text>
+  <path
+     style="fill:#70ad47;fill-opacity:1;fill-rule:evenodd;stroke:none"
+     d="m 4.4494928,298.09424 c 0,-3.47982 2.8198536,-6.29967 6.2996732,-6.29967 h 62.936731 c 3.479819,0 6.279674,2.81985 6.279674,6.29967 v 25.17869 c 0,3.47982 -2.799855,6.27967 -6.279674,6.27967 H 10.749166 c -3.4798196,0 -6.2996732,-2.79985 -6.2996732,-6.27967 z"
+     id="path648"
+     inkscape:connector-curvature="0" />
+  <path
+     style="fill:none;stroke:#507e32;stroke-width:1.33993042px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:8;stroke-dasharray:none;stroke-opacity:1"
+     clip-path="url(#clipEmfPath1)"
+     d="m 5.1997299,298.84448 c 0,-3.47982 2.8198536,-6.29967 6.2996731,-6.29967 h 62.936731 c 3.479819,0 6.279674,2.81985 6.279674,6.29967 v 25.17869 c 0,3.47982 -2.799855,6.27967 -6.279674,6.27967 H 11.499403 c -3.4798195,0 -6.2996731,-2.79985 -6.2996731,-6.27967 z"
+     id="path650"
+     inkscape:connector-curvature="0"
+     transform="translate(-0.75023713,-0.75023713)" />
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-size:14.75px;line-height:125%;font-family:Calibri;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     x="15.616525"
+     y="306.8558"
+     id="text656"><tspan
+       sodipodi:role="line"
+       x="15.616525"
+       y="306.8558"
+       id="tspan654"><tspan
+         dx="0"
+         dy="0"
+         style="font-style:normal;font-variant:normal;font-weight:400;font-size:14.75px;font-family:Calibri;fill:#ffffff"
+         id="tspan652">CAN PHY</tspan></tspan></text>
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-size:14.75px;line-height:125%;font-family:Calibri;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     x="15.13655"
+     y="324.4549"
+     id="text662"><tspan
+       sodipodi:role="line"
+       x="15.13655"
+       y="324.4549"
+       id="tspan660"><tspan
+         dx="0"
+         dy="0"
+         style="font-style:normal;font-variant:normal;font-weight:400;font-size:14.75px;font-family:Calibri;fill:#ffffff"
+         id="tspan658">ATA6561</tspan></tspan></text>
+  <path
+     style="fill:#70ad47;fill-opacity:1;fill-rule:nonzero;stroke:#70ad47;stroke-width:0.01999896px;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+     d="M 85.305293,310.01362 H 271.19564 v 1.33993 H 85.305293 Z m 0,0.65996 2.659862,3.9998 -7.999584,-3.9998 7.999584,-3.99979 z m 185.890347,0 -2.67987,-3.99979 7.99959,3.99979 -7.99959,3.9998 z"
+     id="path664"
+     inkscape:connector-curvature="0" />
+  <path
+     style="fill:#70ad47;fill-opacity:1;fill-rule:nonzero;stroke:#70ad47;stroke-width:0.01999896px;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+     d="m 42.887496,210.79877 v -19.57898 h -1.33993 v 19.57898 z m -0.679964,0 -3.999792,-2.67986 3.999792,7.99959 3.999792,-7.99959 z m 0,-19.57898 3.999792,2.65986 -3.999792,-7.99958 -3.999792,7.99958 z"
+     id="path666"
+     inkscape:connector-curvature="0" />
+  <path
+     style="fill:#70ad47;fill-opacity:1;fill-rule:nonzero;stroke:#70ad47;stroke-width:0.01999896px;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+     d="m 42.887496,286.47484 v -19.57898 h -1.33993 v 19.57898 z m -0.679964,0 -3.999792,-2.67986 3.999792,7.99959 3.999792,-7.99959 z m 0,-19.57898 3.999792,2.65986 -3.999792,-7.99958 -3.999792,7.99958 z"
+     id="path668"
+     inkscape:connector-curvature="0" />
+  <path
+     style="fill:#70ad47;fill-opacity:1;fill-rule:evenodd;stroke:none"
+     d="m 185.88007,350.91149 c 0,-3.47981 2.83985,-6.31967 6.31967,-6.31967 h 62.87673 c 3.49982,0 6.31967,2.83986 6.31967,6.31967 v 25.27869 c 0,3.49982 -2.81985,6.31967 -6.31967,6.31967 h -62.87673 c -3.47982,0 -6.31967,-2.81985 -6.31967,-6.31967 z"
+     id="path670"
+     inkscape:connector-curvature="0" />
+  <path
+     style="fill:none;stroke:#507e32;stroke-width:1.33993042px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:8;stroke-dasharray:none;stroke-opacity:1"
+     d="m 185.88007,350.91149 c 0,-3.47981 2.83985,-6.31967 6.31967,-6.31967 h 62.87673 c 3.49982,0 6.31967,2.83986 6.31967,6.31967 v 25.27869 c 0,3.49982 -2.81985,6.31967 -6.31967,6.31967 h -62.87673 c -3.47982,0 -6.31967,-2.81985 -6.31967,-6.31967 z"
+     id="path672"
+     inkscape:connector-curvature="0" />
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;line-height:125%;font-family:Calibri;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     x="194.32803"
+     y="367.61197"
+     id="text678"><tspan
+       sodipodi:role="line"
+       x="194.32803"
+       y="367.61197"
+       id="tspan676"><tspan
+         dx="0"
+         dy="0"
+         style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;font-family:Calibri;fill:#ffffff"
+         id="tspan674">Config ROM</tspan></tspan></text>
+  <path
+     style="fill:#70ad47;fill-opacity:1;fill-rule:nonzero;stroke:#70ad47;stroke-width:0.01999896px;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+     d="m 224.31807,414.98817 v -27.13859 h -1.33993 v 27.13859 z m -0.67996,0 -3.9998,-2.67986 3.9998,7.99958 3.99979,-7.99958 z m 0,-27.13859 3.99979,2.65986 -3.99979,-7.99959 -3.9998,7.99959 z"
+     id="path680"
+     inkscape:connector-curvature="0" />
+  <path
+     style="fill:#ffffff;fill-opacity:1;fill-rule:evenodd;stroke:none"
+     d="m 510.82319,170.84085 v 37.75804 h 90.71529 v -37.75804 z"
+     id="path682"
+     inkscape:connector-curvature="0" />
+  <path
+     style="fill:none;stroke:#5b9bd5;stroke-width:1.33993042px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:8;stroke-dasharray:none;stroke-opacity:1"
+     d="m 510.82319,170.84085 h 90.71529 v 37.75804 h -90.71529 z"
+     id="path684"
+     inkscape:connector-curvature="0" />
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-size:14.75px;line-height:125%;font-family:Calibri;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     x="527.76611"
+     y="194.70332"
+     id="text690"><tspan
+       sodipodi:role="line"
+       x="527.76611"
+       y="194.70332"
+       id="tspan688"><tspan
+         dx="0"
+         dy="0"
+         style="font-style:normal;font-variant:normal;font-weight:400;font-size:14.75px;font-family:Calibri;fill:#000000"
+         id="tspan686">M.2 2230</tspan></tspan></text>
+  <path
+     style="fill:#ffffff;fill-opacity:1;fill-rule:evenodd;stroke:none"
+     d="m 155.64164,223.63811 v 37.91803 h 90.71529 v -37.91803 z"
+     id="path692"
+     inkscape:connector-curvature="0" />
+  <path
+     style="fill:none;stroke:#5b9bd5;stroke-width:1.33993042px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:8;stroke-dasharray:none;stroke-opacity:1"
+     d="m 155.64164,223.63811 h 90.71529 v 37.91803 h -90.71529 z"
+     id="path694"
+     inkscape:connector-curvature="0" />
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-size:14.75px;line-height:125%;font-family:Calibri;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     x="166.71313"
+     y="238.82033"
+     id="text700"><tspan
+       sodipodi:role="line"
+       x="166.71313"
+       y="238.82033"
+       id="tspan698"><tspan
+         dx="0"
+         dy="0"
+         style="font-style:normal;font-variant:normal;font-weight:400;font-size:14.75px;font-family:Calibri;fill:#000000"
+         id="tspan696">Extension 1</tspan></tspan></text>
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-size:14.75px;line-height:125%;font-family:Calibri;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     x="176.47263"
+     y="256.4194"
+     id="text706"><tspan
+       sodipodi:role="line"
+       x="176.47263"
+       y="256.4194"
+       id="tspan704"><tspan
+         dx="0"
+         dy="0"
+         style="font-style:normal;font-variant:normal;font-weight:400;font-size:14.75px;font-family:Calibri;fill:#000000"
+         id="tspan702">2x6 pins</tspan></tspan></text>
+  <path
+     style="fill:#ffffff;fill-opacity:1;fill-rule:evenodd;stroke:none"
+     d="m 155.64164,155.64164 v 37.75804 h 90.71529 v -37.75804 z"
+     id="path708"
+     inkscape:connector-curvature="0" />
+  <path
+     style="fill:none;stroke:#5b9bd5;stroke-width:1.33993042px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:8;stroke-dasharray:none;stroke-opacity:1"
+     d="m 155.64164,155.64164 h 90.71529 v 37.75804 h -90.71529 z"
+     id="path710"
+     inkscape:connector-curvature="0" />
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-size:14.75px;line-height:125%;font-family:Calibri;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     x="166.71313"
+     y="170.78481"
+     id="text716"><tspan
+       sodipodi:role="line"
+       x="166.71313"
+       y="170.78481"
+       id="tspan714"><tspan
+         dx="0"
+         dy="0"
+         style="font-style:normal;font-variant:normal;font-weight:400;font-size:14.75px;font-family:Calibri;fill:#000000"
+         id="tspan712">Extension 2</tspan></tspan></text>
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-size:14.75px;line-height:125%;font-family:Calibri;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     x="172.63283"
+     y="188.38388"
+     id="text722"><tspan
+       sodipodi:role="line"
+       x="172.63283"
+       y="188.38388"
+       id="tspan720"><tspan
+         dx="0"
+         dy="0"
+         style="font-style:normal;font-variant:normal;font-weight:400;font-size:14.75px;font-family:Calibri;fill:#000000"
+         id="tspan718">2x10 pins</tspan></tspan></text>
+  <path
+     style="fill:#70ad47;fill-opacity:1;fill-rule:evenodd;stroke:none"
+     d="m 609.05809,92.724908 c 0,-6.959639 5.6397,-12.599346 12.59934,-12.599346 h 65.5566 c 6.95964,0 12.55935,5.639707 12.55935,12.599346 v 50.357382 c 0,6.95964 -5.59971,12.55935 -12.55935,12.55935 h -65.5566 c -6.95964,0 -12.59934,-5.59971 -12.59934,-12.55935 z"
+     id="path724"
+     inkscape:connector-curvature="0" />
+  <path
+     style="fill:none;stroke:#507e32;stroke-width:1.31993139px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:8;stroke-dasharray:none;stroke-opacity:1"
+     clip-path="url(#clipEmfPath1)"
+     d="m 609.80833,93.475145 c 0,-6.959639 5.6397,-12.599346 12.59934,-12.599346 h 65.5566 c 6.95964,0 12.55935,5.639707 12.55935,12.599346 v 50.357385 c 0,6.95964 -5.59971,12.55935 -12.55935,12.55935 h -65.5566 c -6.95964,0 -12.59934,-5.59971 -12.59934,-12.55935 z"
+     id="path726"
+     inkscape:connector-curvature="0"
+     transform="translate(-0.75023713,-0.75023713)" />
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-size:14.75px;line-height:125%;font-family:Calibri;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     x="634.66589"
+     y="114.08852"
+     id="text732"><tspan
+       sodipodi:role="line"
+       x="634.66589"
+       y="114.08852"
+       id="tspan730"><tspan
+         dx="0"
+         dy="0"
+         style="font-style:normal;font-variant:normal;font-weight:400;font-size:14.75px;font-family:Calibri;fill:#ffffff"
+         id="tspan728">DC/DC</tspan></tspan></text>
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-size:14.75px;line-height:125%;font-family:Calibri;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     x="621.70654"
+     y="131.68761"
+     id="text738"><tspan
+       sodipodi:role="line"
+       x="621.70654"
+       y="131.68761"
+       id="tspan736"><tspan
+         dx="0"
+         dy="0"
+         style="font-style:normal;font-variant:normal;font-weight:400;font-size:14.75px;font-family:Calibri;fill:#ffffff"
+         id="tspan734">Converters</tspan></tspan></text>
+  <path
+     style="fill:#70ad47;fill-opacity:1;fill-rule:nonzero;stroke:#70ad47;stroke-width:0.03999792px;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+     d="m 655.17569,42.207532 v 32.478313 h -1.31993 V 42.207532 Z m -0.67996,32.478313 3.99979,-2.679861 -3.99979,7.999585 -3.9998,-7.999585 z"
+     id="path740"
+     inkscape:connector-curvature="0" />
+  <path
+     style="fill:#70ad47;fill-opacity:1;fill-rule:nonzero;stroke:#70ad47;stroke-width:0.01999896px;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+     d="m 609.05809,117.22363 h -24.89871 v 1.33993 h 24.89871 z m -24.89871,0.65997 2.65986,-3.99979 -7.99958,3.99979 7.99958,3.99979 z"
+     id="path742"
+     inkscape:connector-curvature="0" />
+  <path
+     style="fill:#70ad47;fill-opacity:1;fill-rule:nonzero;stroke:#70ad47;stroke-width:0.00999948px;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+     d="M 80.635536,74.675845 V 47.547254 h -1.329931 v 27.128591 z m -0.669965,0 -3.999793,-2.669861 3.999793,7.999585 3.999792,-7.999585 z m 0,-27.128591 3.999792,2.659862 -3.999792,-7.999584 -3.999793,7.999584 z"
+     id="path744"
+     inkscape:connector-curvature="0" />
+  <path
+     style="fill:#70ad47;fill-opacity:1;fill-rule:nonzero;stroke:#70ad47;stroke-width:0.01999896px;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+     d="M 472.40518,286.45484 V 189.0599 h 33.13828 v 1.33993 h -32.47831 l 0.67996,-0.67996 v 96.73497 z m 0.65997,0 3.99979,-2.67986 -3.99979,7.99959 -3.99979,-7.99959 z m 32.47831,-96.73497 -2.67986,-3.9998 7.99959,3.9998 -7.99959,3.99979 z"
+     id="path746"
+     inkscape:connector-curvature="0" />
+  <path
+     style="fill:#70ad47;fill-opacity:1;fill-rule:nonzero;stroke:#70ad47;stroke-width:0.01999896px;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+     d="M 315.07336,286.37485 V 173.86069 h -63.37671 v 1.33993 h 62.69674 l -0.65996,-0.67996 v 111.85419 z m -0.67997,0 -3.99979,-2.67986 3.99979,7.99958 3.99979,-7.99958 z m -62.69674,-111.85419 2.65986,-3.9998 -7.99958,3.9998 7.99958,3.99979 z"
+     id="path748"
+     inkscape:connector-curvature="0" />
+  <path
+     style="fill:#70ad47;fill-opacity:1;fill-rule:nonzero;stroke:#70ad47;stroke-width:0.01999896px;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+     d="m 292.39453,286.33485 v -44.47769 h -40.69788 v 1.33993 h 40.01792 l -0.65997,-0.67997 v 43.81773 z m -0.67996,0 -3.99979,-2.67986 3.99979,7.99958 3.99979,-7.99958 z m -40.01792,-43.81773 2.65986,-3.99979 -7.99958,3.99979 7.99958,3.9998 z"
+     id="path750"
+     inkscape:connector-curvature="0" />
+  <path
+     style="fill:#70ad47;fill-opacity:1;fill-rule:nonzero;stroke:#70ad47;stroke-width:0.01999896px;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+     d="M 337.75218,286.45484 V 98.344616 H 160.98136 v 1.339927 h 176.09085 l -0.65996,-0.679961 V 286.45484 Z m -0.67997,0 -3.99979,-2.67986 3.99979,7.99959 3.9998,-7.99959 z M 160.98136,99.004582 l 2.65986,-3.999792 -7.99958,3.999792 7.99958,3.999788 z"
+     id="path752"
+     inkscape:connector-curvature="0" />
+  <path
+     style="fill:#70ad47;fill-opacity:1;fill-rule:nonzero;stroke:#70ad47;stroke-width:0.01999896px;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+     d="M 360.431,286.37485 V 22.668547 H 160.98136 v 1.33993 h 198.76968 l -0.65997,-0.679965 V 286.37485 Z m -0.67996,0 -3.9998,-2.67986 3.9998,7.99958 3.99979,-7.99958 z M 160.98136,23.328512 l 2.65986,-3.999792 -7.99958,3.999792 7.99958,3.999793 z"
+     id="path754"
+     inkscape:connector-curvature="0" />
+  <path
+     style="fill:#70ad47;fill-opacity:1;fill-rule:nonzero;stroke:#70ad47;stroke-width:0.01999896px;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+     d="M 428.30747,286.35485 V 47.547254 h -1.33993 V 286.35485 Z m -0.67996,0 -3.99979,-2.67986 3.99979,7.99958 3.99979,-7.99958 z m 0,-238.807596 3.99979,2.659862 -3.99979,-7.999584 -3.99979,7.999584 z"
+     id="path756"
+     inkscape:connector-curvature="0" />
+  <path
+     style="fill:#ffffff;fill-opacity:1;fill-rule:evenodd;stroke:none"
+     d="M 488.10437,4.4494928 V 42.207532 h 90.71529 V 4.4494928 Z"
+     id="path758"
+     inkscape:connector-curvature="0" />
+  <path
+     style="fill:none;stroke:#5b9bd5;stroke-width:1.33993042px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:8;stroke-dasharray:none;stroke-opacity:1"
+     clip-path="url(#clipEmfPath1)"
+     d="M 488.85461,5.1997299 H 579.5699 V 42.957769 h -90.71529 z"
+     id="path760"
+     inkscape:connector-curvature="0"
+     transform="translate(-0.75023713,-0.75023713)" />
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-size:14.75px;line-height:125%;font-family:Calibri;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     x="498.52798"
+     y="19.59474"
+     id="text766"><tspan
+       sodipodi:role="line"
+       x="498.52798"
+       y="19.59474"
+       id="tspan764"><tspan
+         dx="0"
+         dy="0"
+         style="font-style:normal;font-variant:normal;font-weight:400;font-size:14.75px;font-family:Calibri;fill:#000000"
+         id="tspan762">Camera 0/1</tspan></tspan></text>
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-size:14.75px;line-height:125%;font-family:Calibri;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     x="499.48792"
+     y="37.193829"
+     id="text772"><tspan
+       sodipodi:role="line"
+       x="499.48792"
+       y="37.193829"
+       id="tspan770"><tspan
+         dx="0"
+         dy="0"
+         style="font-style:normal;font-variant:normal;font-weight:400;font-size:14.75px;font-family:Calibri;fill:#000000"
+         id="tspan768">FPC 15 pins</tspan></tspan></text>
+  <path
+     style="fill:#70ad47;fill-opacity:1;fill-rule:nonzero;stroke:#70ad47;stroke-width:0.01999896px;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+     d="M 449.68636,286.35485 V 98.944585 h 83.81565 l -0.65996,0.679968 V 47.547254 h 1.33993 v 52.737256 h -83.83565 l 0.67996,-0.659957 V 286.35485 Z m 0.65997,0 3.99979,-2.67986 -3.99979,7.99958 -3.99979,-7.99958 z m 83.15568,-238.807596 -3.99979,2.659862 3.99979,-7.999584 3.99979,7.999584 z"
+     id="path774"
+     inkscape:connector-curvature="0" />
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;line-height:125%;font-family:Calibri;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     x="575.35632"
+     y="110.44305"
+     id="text780"><tspan
+       sodipodi:role="line"
+       x="575.35632"
+       y="110.44305"
+       id="tspan778"><tspan
+         dx="0"
+         dy="0"
+         style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;font-family:Calibri;fill:#000000"
+         id="tspan776">Loads</tspan></tspan></text>
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;line-height:125%;font-family:Calibri;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     x="461.60391"
+     y="150.18619"
+     id="text786"><tspan
+       sodipodi:role="line"
+       x="461.60391"
+       y="150.18619"
+       id="tspan784"><tspan
+         dx="0"
+         dy="0"
+         style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;font-family:Calibri;fill:#000000"
+         id="tspan782">USB2.0,</tspan></tspan></text>
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;line-height:125%;font-family:Calibri;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     x="474.88321"
+     y="164.58543"
+     id="text792"><tspan
+       sodipodi:role="line"
+       x="474.88321"
+       y="164.58543"
+       id="tspan790"><tspan
+         dx="0"
+         dy="0"
+         style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;font-family:Calibri;fill:#000000"
+         id="tspan788">PCIe,</tspan></tspan></text>
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;line-height:125%;font-family:Calibri;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     x="470.08347"
+     y="178.98468"
+     id="text798"><tspan
+       sodipodi:role="line"
+       x="470.08347"
+       y="178.98468"
+       id="tspan796"><tspan
+         dx="0"
+         dy="0"
+         style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;font-family:Calibri;fill:#000000"
+         id="tspan794">GPIOs</tspan></tspan></text>
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;line-height:125%;font-family:Calibri;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     x="484.80228"
+     y="65.086029"
+     id="text804"><tspan
+       sodipodi:role="line"
+       x="484.80228"
+       y="65.086029"
+       id="tspan802"><tspan
+         dx="0"
+         dy="0"
+         style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;font-family:Calibri;fill:#000000"
+         id="tspan800">MIPI CSI</tspan></tspan></text>
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;line-height:125%;font-family:Calibri;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     x="386.34201"
+     y="65.086029"
+     id="text810"><tspan
+       sodipodi:role="line"
+       x="386.34201"
+       y="65.086029"
+       id="tspan808"><tspan
+         dx="0"
+         dy="0"
+         style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;font-family:Calibri;fill:#000000"
+         id="tspan806">USB2.0</tspan></tspan></text>
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;line-height:125%;font-family:Calibri;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     x="166.9832"
+     y="42.40752"
+     id="text816"><tspan
+       sodipodi:role="line"
+       x="166.9832"
+       y="42.40752"
+       id="tspan814"><tspan
+         dx="0"
+         dy="0"
+         style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;font-family:Calibri;fill:#000000"
+         id="tspan812">USB2.0, USB3.0, DP</tspan></tspan></text>
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;line-height:125%;font-family:Calibri;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     x="91.388184"
+     y="65.086029"
+     id="text822"><tspan
+       sodipodi:role="line"
+       x="91.388184"
+       y="65.086029"
+       id="tspan820"><tspan
+         dx="0"
+         dy="0"
+         style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;font-family:Calibri;fill:#000000"
+         id="tspan818">CC, SBU</tspan></tspan></text>
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;line-height:125%;font-family:Calibri;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     x="169.08299"
+     y="118.00254"
+     id="text828"><tspan
+       sodipodi:role="line"
+       x="169.08299"
+       y="118.00254"
+       id="tspan826"><tspan
+         dx="0"
+         dy="0"
+         style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;font-family:Calibri;fill:#000000"
+         id="tspan824">DP AUX, HPD</tspan></tspan></text>
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;line-height:125%;font-family:Calibri;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     x="257.69724"
+     y="163.14507"
+     id="text834"><tspan
+       sodipodi:role="line"
+       x="257.69724"
+       y="163.14507"
+       id="tspan832"><tspan
+         dx="0"
+         dy="0"
+         style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;font-family:Calibri;fill:#000000"
+         id="tspan830">I2S, I2C, GPIOs</tspan></tspan></text>
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;line-height:125%;font-family:Calibri;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     x="257.69724"
+     y="223.62111"
+     id="text840"><tspan
+       sodipodi:role="line"
+       x="257.69724"
+       y="223.62111"
+       id="tspan838"><tspan
+         dx="0"
+         dy="0"
+         style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;font-family:Calibri;fill:#000000"
+         id="tspan836">SPI, UART, </tspan></tspan></text>
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;line-height:125%;font-family:Calibri;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     x="257.69724"
+     y="238.02037"
+     id="text846"><tspan
+       sodipodi:role="line"
+       x="257.69724"
+       y="238.02037"
+       id="tspan844"><tspan
+         dx="0"
+         dy="0"
+         style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;font-family:Calibri;fill:#000000"
+         id="tspan842">I2C, GPIOs</tspan></tspan></text>
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;line-height:125%;font-family:Calibri;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     x="91.388184"
+     y="306.77563"
+     id="text852"><tspan
+       sodipodi:role="line"
+       x="91.388184"
+       y="306.77563"
+       id="tspan850"><tspan
+         dx="0"
+         dy="0"
+         style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;font-family:Calibri;fill:#000000"
+         id="tspan848">CAN, (UART)</tspan></tspan></text>
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;line-height:125%;font-family:Calibri;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     x="46.031166"
+     y="205.08263"
+     id="text858"><tspan
+       sodipodi:role="line"
+       x="46.031166"
+       y="205.08263"
+       id="tspan856"><tspan
+         dx="0"
+         dy="0"
+         style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;font-family:Calibri;fill:#000000"
+         id="tspan854">CAN</tspan></tspan></text>
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;line-height:125%;font-family:Calibri;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     x="46.031166"
+     y="280.67767"
+     id="text864"><tspan
+       sodipodi:role="line"
+       x="46.031166"
+       y="280.67767"
+       id="tspan862"><tspan
+         dx="0"
+         dy="0"
+         style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;font-family:Calibri;fill:#000000"
+         id="tspan860">CAN</tspan></tspan></text>
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;line-height:125%;font-family:Calibri;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     x="227.45923"
+     y="405.04916"
+     id="text870"><tspan
+       sodipodi:role="line"
+       x="227.45923"
+       y="405.04916"
+       id="tspan868"><tspan
+         dx="0"
+         dy="0"
+         style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;font-family:Calibri;fill:#000000"
+         id="tspan866">QSPI</tspan></tspan></text>
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;line-height:125%;font-family:Calibri;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     x="136.74519"
+     y="405.04916"
+     id="text876"><tspan
+       sodipodi:role="line"
+       x="136.74519"
+       y="405.04916"
+       id="tspan874"><tspan
+         dx="0"
+         dy="0"
+         style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;font-family:Calibri;fill:#000000"
+         id="tspan872">QSPI x2</tspan></tspan></text>
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;line-height:125%;font-family:Calibri;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     x="46.031166"
+     y="405.04916"
+     id="text882"><tspan
+       sodipodi:role="line"
+       x="46.031166"
+       y="405.04916"
+       id="tspan880"><tspan
+         dx="0"
+         dy="0"
+         style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;font-family:Calibri;fill:#000000"
+         id="tspan878">SPI</tspan></tspan></text>
+  <path
+     style="fill:#70ad47;fill-opacity:1;fill-rule:nonzero;stroke:#70ad47;stroke-width:0.01999896px;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+     d="m 42.887496,414.98817 v -27.13859 h -1.33993 v 27.13859 z m -0.679964,0 -3.999792,-2.67986 3.999792,7.99958 3.999792,-7.99958 z m 0,-27.13859 3.999792,2.65986 -3.999792,-7.99959 -3.999792,7.99959 z"
+     id="path884"
+     inkscape:connector-curvature="0" />
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;line-height:125%;font-family:Calibri;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     x="673.46991"
+     y="518.44171"
+     id="text890"><tspan
+       sodipodi:role="line"
+       x="673.46991"
+       y="518.44171"
+       id="tspan888"><tspan
+         dx="0"
+         dy="0"
+         style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;font-family:Calibri;fill:#000000"
+         id="tspan886">I2C</tspan></tspan></text>
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;line-height:125%;font-family:Calibri;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     x="582.7558"
+     y="518.44171"
+     id="text896"><tspan
+       sodipodi:role="line"
+       x="582.7558"
+       y="518.44171"
+       id="tspan894"><tspan
+         dx="0"
+         dy="0"
+         style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;font-family:Calibri;fill:#000000"
+         id="tspan892">PWM</tspan></tspan></text>
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;line-height:125%;font-family:Calibri;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     x="492.04181"
+     y="518.44171"
+     id="text902"><tspan
+       sodipodi:role="line"
+       x="492.04181"
+       y="518.44171"
+       id="tspan900"><tspan
+         dx="0"
+         dy="0"
+         style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;font-family:Calibri;fill:#000000"
+         id="tspan898">PWM</tspan></tspan></text>
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;line-height:125%;font-family:Calibri;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     x="401.32779"
+     y="518.44171"
+     id="text908"><tspan
+       sodipodi:role="line"
+       x="401.32779"
+       y="518.44171"
+       id="tspan906"><tspan
+         dx="0"
+         dy="0"
+         style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;font-family:Calibri;fill:#000000"
+         id="tspan904">PWM</tspan></tspan></text>
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;line-height:125%;font-family:Calibri;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     x="219.89972"
+     y="518.44171"
+     id="text914"><tspan
+       sodipodi:role="line"
+       x="219.89972"
+       y="518.44171"
+       id="tspan912"><tspan
+         dx="0"
+         dy="0"
+         style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;font-family:Calibri;fill:#000000"
+         id="tspan910">PWM</tspan></tspan></text>
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;line-height:125%;font-family:Calibri;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     x="310.61374"
+     y="518.44171"
+     id="text920"><tspan
+       sodipodi:role="line"
+       x="310.61374"
+       y="518.44171"
+       id="tspan918"><tspan
+         dx="0"
+         dy="0"
+         style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;font-family:Calibri;fill:#000000"
+         id="tspan916">PWM</tspan></tspan></text>
+  <path
+     style="fill:#70ad47;fill-opacity:1;fill-rule:evenodd;stroke:none"
+     d="m 503.30358,237.61738 c 0,-3.47982 2.81985,-6.29967 6.29967,-6.29967 h 55.41712 c 3.47982,0 6.27968,2.81985 6.27968,6.29967 v 25.17869 c 0,3.47982 -2.79986,6.27968 -6.27968,6.27968 h -55.41712 c -3.47982,0 -6.29967,-2.79986 -6.29967,-6.27968 z"
+     id="path922"
+     inkscape:connector-curvature="0" />
+  <path
+     style="fill:none;stroke:#507e32;stroke-width:1.33993042px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:8;stroke-dasharray:none;stroke-opacity:1"
+     d="m 503.30358,237.61738 c 0,-3.47982 2.81985,-6.29967 6.29967,-6.29967 h 55.41712 c 3.47982,0 6.27968,2.81985 6.27968,6.29967 v 25.17869 c 0,3.47982 -2.79986,6.27968 -6.27968,6.27968 h -55.41712 c -3.47982,0 -6.29967,-2.79986 -6.29967,-6.27968 z"
+     id="path924"
+     inkscape:connector-curvature="0" />
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-size:14.0625px;line-height:125%;font-family:Calibri;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     x="521.55334"
+     y="246.93979"
+     id="text930"><tspan
+       sodipodi:role="line"
+       x="521.55334"
+       y="246.93979"
+       id="tspan928"><tspan
+         dx="0"
+         dy="0"
+         style="font-style:normal;font-variant:normal;font-weight:400;font-size:14.0625px;font-family:Calibri;fill:#ffffff"
+         id="tspan926">ADC3</tspan></tspan></text>
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-size:13.25px;line-height:125%;font-family:Calibri;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     x="507.95404"
+     y="263.09894"
+     id="text936"><tspan
+       sodipodi:role="line"
+       x="507.95404"
+       y="263.09894"
+       id="tspan934"><tspan
+         dx="0"
+         dy="0"
+         style="font-style:normal;font-variant:normal;font-weight:400;font-size:13.25px;font-family:Calibri;fill:#ffffff"
+         id="tspan932">ADS1015</tspan></tspan></text>
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-size:8.9375px;line-height:125%;font-family:Calibri;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     x="556.75153"
+     y="259.09915"
+     id="text942"><tspan
+       sodipodi:role="line"
+       x="556.75153"
+       y="259.09915"
+       id="tspan940"><tspan
+         dx="0"
+         dy="0"
+         style="font-style:normal;font-variant:normal;font-weight:400;font-size:8.9375px;font-family:Calibri;fill:#ffffff"
+         id="tspan938">[1</tspan></tspan></text>
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-size:9.25px;line-height:125%;font-family:Calibri;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     x="563.95111"
+     y="258.93915"
+     id="text948"><tspan
+       sodipodi:role="line"
+       x="563.95111"
+       y="258.93915"
+       id="tspan946"><tspan
+         dx="0"
+         dy="0"
+         style="font-style:normal;font-variant:normal;font-weight:400;font-size:9.25px;font-family:Calibri;fill:#ffffff"
+         id="tspan944">]</tspan></tspan></text>
+  <path
+     style="fill:#70ad47;fill-opacity:1;fill-rule:nonzero;stroke:#70ad47;stroke-width:0.01999896px;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+     d="m 538.06177,286.43484 v -12.01937 h -1.33993 v 12.01937 z m -0.67996,0 -3.99979,-2.67986 3.99979,7.99959 3.99979,-7.99959 z m 0,-12.01937 3.99979,2.65986 -3.99979,-7.99958 -3.99979,7.99958 z"
+     id="path950"
+     inkscape:connector-curvature="0" />
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;line-height:125%;font-family:Calibri;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     x="552.51782"
+     y="284.09711"
+     id="text956"><tspan
+       sodipodi:role="line"
+       x="552.51782"
+       y="284.09711"
+       id="tspan954"><tspan
+         dx="0"
+         dy="0"
+         style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;font-family:Calibri;fill:#000000"
+         id="tspan952">I2C</tspan></tspan></text>
+  <path
+     style="fill:#70ad47;fill-opacity:1;fill-rule:nonzero;stroke:#70ad47;stroke-width:0.03999792px;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+     d="M 655.17569,286.39485 V 161.00136 h -1.31993 v 125.39349 z m -0.67996,0 -3.9998,-2.67986 3.9998,7.99958 3.99979,-7.99958 z m 0,-125.39349 3.99979,2.63986 -3.99979,-7.99958 -3.9998,7.99958 z"
+     id="path958"
+     inkscape:connector-curvature="0" />
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;line-height:125%;font-family:Calibri;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     x="431.5658"
+     y="405.04916"
+     id="text964"><tspan
+       sodipodi:role="line"
+       x="431.5658"
+       y="405.04916"
+       id="tspan962"><tspan
+         dx="0"
+         dy="0"
+         style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;font-family:Calibri;fill:#000000"
+         id="tspan960">SPI, UART, (I2S), GPIOs</tspan></tspan></text>
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;line-height:125%;font-family:Calibri;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     x="575.19635"
+     y="242.52029"
+     id="text970"><tspan
+       sodipodi:role="line"
+       x="575.19635"
+       y="242.52029"
+       id="tspan968"><tspan
+         dx="0"
+         dy="0"
+         style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;font-family:Calibri;fill:#000000"
+         id="tspan966">[1] TLA2024</tspan></tspan></text>
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;line-height:125%;font-family:Calibri;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     x="591.1955"
+     y="256.91956"
+     id="text976"><tspan
+       sodipodi:role="line"
+       x="591.1955"
+       y="256.91956"
+       id="tspan974"><tspan
+         dx="0"
+         dy="0"
+         style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;font-family:Calibri;fill:#000000"
+         id="tspan972">is used</tspan></tspan></text>
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;line-height:125%;font-family:Calibri;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     x="591.1955"
+     y="271.31879"
+     id="text982"><tspan
+       sodipodi:role="line"
+       x="591.1955"
+       y="271.31879"
+       id="tspan980"><tspan
+         dx="0"
+         dy="0"
+         style="font-style:normal;font-variant:normal;font-weight:400;font-size:12px;font-family:Calibri;fill:#000000"
+         id="tspan978">in DVT R1</tspan></tspan></text>
+</svg>
