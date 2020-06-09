@@ -267,5 +267,5 @@
 | 260        | VDD_IN           | Power    |                                  | 5V                                      |
 
 [1] : These pins only exist on Jetson Xavier NX module.<a name="note1"></a>  
-[2] : Only available on DVT R1 board.<a name="note2"></a>  
-[3] : Not available on DVT R1 board.<a name="note3"></a> 
+[2] : Only available in DVT R1 board.<a name="note2"></a>  
+[3] : Not available in DVT R1 board.<a name="note3"></a> 
