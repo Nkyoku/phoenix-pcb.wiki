@@ -33,14 +33,22 @@ Atmel-ICEおよびLPC Link2で動作確認済みである。
 3. [VCForPython27](https://www.microsoft.com/en-us/download/details.aspx?id=44266)をダウンロードしてインストールする。
 4. [cython-hidapi](https://github.com/trezor/cython-hidapi)をインストールする。  
   pipではインストールできないのでリンク先を参考にソースからビルドする。
-5. 「flash.py」中の以下の行のVID(`0x03EB`の箇所)とPID(`0x2141`の箇所)を手持ちのCMSIS-DAPに合わせて変更する。  
+5. `pip2 install intelhex`で[IntelHex](https://pypi.org/project/IntelHex/)をインストールする。
+6. 「flash.py」中の以下の行のVID(`0x03EB`の箇所)とPID(`0x2141`の箇所)を手持ちのCMSIS-DAPに合わせて変更する。  
 `interfaces = HidApiUSB.getConnectedInterfaces(0x03EB, 0x2141)`
-6. 上の写真のようにCMSIS-DAPと基板を接続し、USB Type-C ポート2にUSBケーブルを挿し5Vを供給する。 (20VでもOKだが)  
-7. 「flash.py」を実行する。  
+7. 上の写真のようにCMSIS-DAPと基板を接続し、USB Type-C ポート2にUSBケーブルを挿し5Vを供給する。 (20VでもOKだが)  
+8. 「flash.py」を実行する。  
 フラッシュの消去、書き込みの後、長い時間を掛けてベリファイが行われ  
 「Programming complete」と表示されたら成功である。
-8. USB Type-C ポート2に挿されたUSBケーブルを抜いて一旦電源を落とす。  
+9. USB Type-C ポート2に挿されたUSBケーブルを抜いて一旦電源を落とす。  
 USB-PD対応ACアダプタに接続し、基板裏面のテストパッドでVBUSに電源が供給されていることを確認する。
 
 # Programming FPGA (10CL025YU256C8G)
-<img src="https://github.com/Nkyoku/phoenix-pcb/wiki/images/programming_fpga.jpg" width="640px">
+<img src="https://github.com/Nkyoku/phoenix-pcb/wiki/images/programming_fpga.jpg" width="640px"><br>
+1. 上の写真のようにUSB BlasterとJTAG端子を接続する。  
+なお写真中では正規品ではなく自作した[USB Blasterもどき](http://sa89a.net/mp.cgi/ele/ub.htm)を使用している。
+2. バッテリー端子あるいはUSB Type-C ポート2から給電し、電源スイッチをオンする。
+3. [Quartus® はじめてガイド - デバイス・プログラミングの方法](https://www.macnica.co.jp/business/semiconductor/articles/intel/95605/)を参考に  
+FPGAのコンフィグレーションやフラッシュメモリの書き換えを行う。  
+なお基板上に搭載されているフラッシュメモリはEPCQ16互換である。
+
