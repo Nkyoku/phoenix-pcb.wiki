@@ -49,6 +49,7 @@ USB-PD対応ACアダプタに接続し、基板裏面のテストパッドでVBU
 なお写真中では正規品ではなく自作した[USB Blasterもどき](http://sa89a.net/mp.cgi/ele/ub.htm)を使用している。
 2. バッテリー端子あるいはUSB Type-C ポート2から給電し、電源スイッチをオンする。
 3. [Quartus® はじめてガイド - デバイス・プログラミングの方法](https://www.macnica.co.jp/business/semiconductor/articles/intel/95605/)を参考に  
-FPGAのコンフィグレーションやフラッシュメモリの書き換えを行う。  
+FPGAのコンフィギュレーションやフラッシュメモリの書き換えを行う。  
 なお基板上に搭載されているフラッシュメモリはEPCQ16互換である。
 
+コンフィギュレーションをする際に特にモーターやJetsonが止まっている必要は無い。
