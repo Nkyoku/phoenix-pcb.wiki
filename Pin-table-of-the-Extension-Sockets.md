@@ -1,26 +1,26 @@
 # Extension Socket 1
-| Pin Number | Signal Name | Type   | Description             | Connected to     |
-|------------|-------------|--------|-------------------------|------------------|
-| 1          | GND         | Power  | Ground                  | GND              |
-| 2          | +3V3        | Power  | 3.3V Power Supply       | +3V3             |
-| 3          | +5V         | Power  | 5V Power Supply         | +5V              |
-| 4          | VBAT        | Power  | Battery Power Supply    | VBAT             |
-| 5          | SPI_SCLK    | Output | SPI 0 Clock             | SO-DIMM Pin #91  |
-| 6          | SPI_MOSI    | Output | SPI 0 MOSI              | SO-DIMM Pin #89  |
-| 7          | ~SPI_CS0    | Output | SPI 0 Chip Select 0     | SO-DIMM Pin #95  |
-| 8          | SPI_MISO    | Input  | SPI 0 MISO              | SO-DIMM Pin #93  |
-| 9          | UART_TX     | Output | UART #0 Transmit        | SO-DIMM Pin #99  |
-| 10         | ~SPI_CS1    | Output | SPI 0 Chip Select 1     | SO-DIMM Pin #97  |
-| 11         | ~UART_RTS   | Output | UART #0 Request To Send | SO-DIMM Pin #103 |
-| 12         | UART_RX     | Input  | UART #0 Receive         | SO-DIMM Pin #101 |
-| 13         | GPIO01      | Bidir  | GPIO #01                | SO-DIMM Pin #118 |
-| 14         | ~UART_CTS   | Input  | UART #0 Clear To Send   | SO-DIMM Pin #105 |
-| 15         | GPIO02      | Bidir  | GPIO #02                | SO-DIMM Pin #124 |
-| 16         | GPIO10      | Bidir  | GPIO #10                | SO-DIMM Pin #212 |
-| 17         | I2C0_SDA    | Bidir  | I2C 0 Data              | SO-DIMM Pin #187 |
-| 18         | ~MOD_SLEEP  | Output | Module Sleep            | SO-DIMM Pin #178 |
-| 19         | I2C0_SCL    | Bidir  | I2C0 Clock              | SO-DIMM Pin #185 |
-| 20         | GND         | Power  | Ground                  | GND              |
+| Pin Number | Signal Name | Type   | Description          | Connected to     |
+|------------|-------------|--------|----------------------|------------------|
+| 1          | GND         | Power  | Ground               | GND              |
+| 2          | +3V3        | Power  | 3.3V Power Supply    | +3V3             |
+| 3          | +5V         | Power  | 5V Power Supply      | +5V              |
+| 4          | VBAT        | Power  | Battery Power Supply | VBAT             |
+| 5          | SPI_SCLK    | Output | SPI 0 Clock          | SO-DIMM Pin #91  |
+| 6          | SPI_MOSI    | Output | SPI 0 MOSI           | SO-DIMM Pin #89  |
+| 7          | ~SPI_CS0    | Output | SPI 0 Chip Select 0  | SO-DIMM Pin #95  |
+| 8          | SPI_MISO    | Input  | SPI 0 MISO           | SO-DIMM Pin #93  |
+| 9          | UART_TX     | Output | UART #0 Transmit     | SO-DIMM Pin #99  |
+| 10         | ~SPI_CS1    | Output | SPI 0 Chip Select 1  | SO-DIMM Pin #97  |
+| 11         | KICKER_P    | Bidir  | Kicker Signal+       | J4 #3, J5 #3     |
+| 12         | UART_RX     | Input  | UART #0 Receive      | SO-DIMM Pin #101 |
+| 13         | GPIO01      | Bidir  | GPIO #01             | SO-DIMM Pin #118 |
+| 14         | KICKER_N    | Input  | Kicker Signal-       | J4 #3, J5 #4     |
+| 15         | GPIO02      | Bidir  | GPIO #02             | SO-DIMM Pin #124 |
+| 16         | GPIO10      | Bidir  | GPIO #10             | SO-DIMM Pin #212 |
+| 17         | I2C0_SDA    | Bidir  | I2C 0 Data           | SO-DIMM Pin #187 |
+| 18         | ~MOD_SLEEP  | Output | Module Sleep         | SO-DIMM Pin #178 |
+| 19         | I2C0_SCL    | Bidir  | I2C0 Clock           | SO-DIMM Pin #185 |
+| 20         | GND         | Power  | Ground               | GND              |
 
 # Extension Socket 2
 | Pin Number | Signal Name | Type   | Description                       | Connected to     |
