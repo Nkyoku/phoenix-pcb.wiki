@@ -14,7 +14,7 @@
 | 11         | KICKER_P    | Bidir  | Kicker Signal+       | J4 #3, J5 #3     |
 | 12         | UART_RX     | Input  | UART #0 Receive      | SO-DIMM Pin #101 |
 | 13         | GPIO01      | Bidir  | GPIO #01             | SO-DIMM Pin #118 |
-| 14         | KICKER_N    | Input  | Kicker Signal-       | J4 #3, J5 #4     |
+| 14         | KICKER_N    | Input  | Kicker Signal-       | J4 #4, J5 #4     |
 | 15         | GPIO02      | Bidir  | GPIO #02             | SO-DIMM Pin #124 |
 | 16         | GPIO10      | Bidir  | GPIO #10             | SO-DIMM Pin #212 |
 | 17         | I2C0_SDA    | Bidir  | I2C 0 Data           | SO-DIMM Pin #187 |
