@@ -12,23 +12,23 @@ Jetson Nanoの要求するパワーオン, シャットダウン信号を生成�
 ![Power State Machine](https://github.com/Nkyoku/phoenix-pcb/wiki/images/power-state-machine.svg)  
 * 「Unpowered」  
 最初の電源に接続されていない状態。  
-バッテリーやUSBから電源が供給されるとGreenPAKが起動し「Power down」へ遷移する。
-* 「Power down」  
+バッテリーやUSBから電源が供給されるとGreenPAKが起動し「Power Down」へ遷移する。
+* 「Power Down」  
 電源スイッチがオンされるのを待つ状態。  
-電源スイッチがオフからオンに変化すると「Powering up」に遷移する。
-* 「Powering up」  
+電源スイッチがオフからオンに変化すると「Powering Up」に遷移する。
+* 「Powering Up」  
 起動前の状態。  
 バッテリー電圧が十分なら「Battery Powered」、  
 バッテリー電圧は低いがVSYS電圧が十分(つまりUSB給電されている)なら「USB Powered」へ遷移する。
 * 「Battery Powered」, 「USB Powered」  
 各種DC/DCコンバータがオンになりFPGAやJetson Nanoが起動している状態。  
 しかし「USB Powered」状態ではモーターは回せない。  
-電源スイッチがオフされる、あるいはJetson NanoからGreenPAKへシャットダウン要求が送られると「Shutting down」へ遷移する。
-* 「Shutting down」  
+電源スイッチがオフされる、あるいはJetson NanoからGreenPAKへシャットダウン要求が送られると「Shutting Down」へ遷移する。
+* 「Shutting Down」  
 シャットダウンを待つ状態。  
 GreenPAKからFPGAへ停止信号が送られるためモーターは停止する。  
 GreenPAKはJetson Nanoのシャットダウンボタンを電気的に何度もオン・オフしシャットダウンを促す。<sup>[1]</sup>  
-Jetson Nanoからのシャットダウン要求を受け取ると「Power down」へ遷移する。
+Jetson Nanoからのシャットダウン要求を受け取ると「Power Down」へ遷移する。
 * 「Fault」  
 フォルト状態を検知した状態。  
 DC/DCコンバータは強制停止する。  
