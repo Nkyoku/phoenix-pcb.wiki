@@ -1,4 +1,4 @@
-# 概要
+# Summary
 本基板「Phoenix」はロボカップSSL用ロボットの制御回路である。  
 主な特徴は以下のとおりである。
 * Jetson Nanoによる機体制御 (Jetson Xavier NXも搭載可能)
@@ -22,9 +22,9 @@ GitHubのReleasesページよりガーバーと実装データをダウンロー
 ペースト手刷りと手載せをするにはIMUのLGAパッケージが特に難易度が高いためである(慣れればできるが失敗の可能性が付きまとう)。
 
 # Programming
-本基板にはプログラミングが必要なICが3つ搭載されている。  
-まず初めに電源制御に関わるGreenPAKに書き込み、続いてCYPD5125に書き込む。  
-Jetson Nanoが起動するようになったらFPGAのフラッシュメモリーへビットストリームを書き込む。
+本基板にはプログラム書き込みが必要なICが3つ搭載されている。  
+まず初めに電源制御に関わるGreenPAKにロジックを書き込み、続いてCYPD5125にカスタムファームウェアを書き込む。  
+Jetson Nanoが起動するようになったらFPGAに接続されたフラッシュメモリへビットストリームを書き込む。
 1. [Programming SLG46826G](Programming-SLG46826G)  
 2. [Programming CYPD5125](Programming-CYPD5125)
 3. [Programming FPGA](Programming-FPGA)
