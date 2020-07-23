@@ -1,3 +1,4 @@
+# Electrical Specifications
 |                                 | Min. | Typ. | Max. | Unit |
 |---------------------------------|------|------|------|------|
 | Battery Input Voltage           | 20   |      | 25.2 | V    |
