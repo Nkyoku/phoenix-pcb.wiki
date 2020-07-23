@@ -15,6 +15,9 @@
 # Block Diagram
 ![Block Diagram](https://github.com/Nkyoku/phoenix-pcb/wiki/images/Signal-routing-block-diagram.svg)
 
+# Specifications
+[Specifications](Specifications)
+
 # Manufacturing
 GitHubのReleasesページよりガーバーと実装データをダウンロードする。  
 生基板は[PCB Manufacturing](PCB-Manufacturing)を参考に基板屋さんにガーバーを提出し製造する。  
